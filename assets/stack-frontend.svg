@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="98" viewBox="0 0 640 98" role="img" aria-labelledby="title">
+  <title id="title">Frontend — HTML, CSS, JavaScript, React, Tailwind CSS</title>
+  <rect x="1" y="1" width="638" height="96" rx="6" fill="#0a171e" stroke="#294653" stroke-width="2"/>
+  <path d="M12 14v20" stroke="#67e8f9" stroke-width="3"/>
+  <text x="28" y="35" fill="#67e8f9" font-family="'Segoe UI', Arial, sans-serif" font-size="27" font-weight="700">Frontend</text>
+  <rect x="28" y="45" width="90" height="41" rx="4" fill="#10212b" stroke="#67e8f9" stroke-opacity=".65"/>
+  <text x="73.0" y="75" fill="#f2fbff" font-family="'Segoe UI', Arial, sans-serif" font-size="29" font-weight="600" text-anchor="middle">HTML</text>
+  <rect x="127" y="45" width="65" height="41" rx="4" fill="#10212b" stroke="#67e8f9" stroke-opacity=".65"/>
+  <text x="159.5" y="75" fill="#f2fbff" font-family="'Segoe UI', Arial, sans-serif" font-size="29" font-weight="600" text-anchor="middle">CSS</text>
+  <rect x="201" y="45" width="143" height="41" rx="4" fill="#10212b" stroke="#67e8f9" stroke-opacity=".65"/>
+  <text x="272.5" y="75" fill="#f2fbff" font-family="'Segoe UI', Arial, sans-serif" font-size="29" font-weight="600" text-anchor="middle">JavaScript</text>
+  <rect x="353" y="45" width="86" height="41" rx="4" fill="#10212b" stroke="#67e8f9" stroke-opacity=".65"/>
+  <text x="396.0" y="75" fill="#f2fbff" font-family="'Segoe UI', Arial, sans-serif" font-size="29" font-weight="600" text-anchor="middle">React</text>
+  <rect x="448" y="45" width="183" height="41" rx="4" fill="#10212b" stroke="#67e8f9" stroke-opacity=".65"/>
+  <text x="539.5" y="75" fill="#f2fbff" font-family="'Segoe UI', Arial, sans-serif" font-size="29" font-weight="600" text-anchor="middle">Tailwind CSS</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-labelledby="title">
+  <title id="title">Fiko Hilmy Dzaky — Web Development · Software Engineering — Seeking Internship</title>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="640" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#081319"/>
+      <stop offset="1" stop-color="#102c38"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#5fb2c3" stroke-opacity=".11"/>
+    </pattern>
+    <filter id="glow" x="-.2" y="-.3" width="1.4" height="1.6">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+  <path d="M2 2H616L638 24V258H24L2 236Z" fill="#0a171e"/>
+  <path d="M2 2H616L638 24V258H24L2 236Z" fill="url(#panel)" stroke="#416371" stroke-width="2"/>
+  <path d="M382 3H615L637 25V257H382Z" fill="url(#grid)"/>
+  <path d="M21 50V21H50M590 21H619V50M21 211V239H50M619 211V239H590" fill="none" stroke="#67e8f9" stroke-width="2"/>
+  <path d="M52 135H586" stroke="#345663"/>
+  <path d="M52 135H123" stroke="#67e8f9" stroke-width="2"/>
+  <text x="52" y="112" fill="#67e8f9" font-family="'Segoe UI', Arial, sans-serif" font-size="61" font-weight="700" opacity=".26" filter="url(#glow)">Fiko Hilmy Dzaky</text>
+  <text x="52" y="112" fill="#f2fbff" font-family="'Segoe UI', Arial, sans-serif" font-size="61" font-weight="700">Fiko Hilmy Dzaky</text>
+  <text x="52" y="171" fill="#bed2dd" font-family="'Segoe UI', Arial, sans-serif" font-size="27" font-weight="600">Web Development · Software Engineering</text>
+  <path d="M52 191H349L360 202V231H52Z" fill="#10333e" stroke="#4fbdce"/>
+  <circle cx="70" cy="212" r="4" fill="#67e8f9"/>
+  <text x="83" y="220" fill="#67e8f9" font-family="Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="700">SEEKING INTERNSHIP</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="152" viewBox="0 0 640 152" role="img" aria-labelledby="title">
+  <title id="title">Dapur Ibu — Production planning and inventory for catering — Go · MySQL · Bootstrap</title>
+  <path d="M1 1H620L639 20V151H20L1 132Z" fill="#0a171e" stroke="#294653" stroke-width="2"/>
+  <path d="M26 24H47M26 24V45" stroke="#67e8f9" stroke-width="2" fill="none"/>
+  <path d="M27 101H613" stroke="#294653"/>
+  <text x="52" y="54" fill="#f2fbff" font-family="'Segoe UI', Arial, sans-serif" font-size="35" font-weight="700">Dapur Ibu</text>
+  <text x="28" y="88" fill="#bed2dd" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="400">Production planning and inventory for catering</text>
+  <text x="28" y="132" fill="#67e8f9" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="600">Go · MySQL · Bootstrap</text>
+  <text x="610" y="132" fill="#f2fbff" font-family="Consolas, 'Liberation Mono', monospace" font-size="25" font-weight="700" text-anchor="end">REPO ↗</text>
+</svg>

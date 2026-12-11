@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="98" viewBox="0 0 640 98" role="img" aria-labelledby="title">
+  <title id="title">Database — MySQL</title>
+  <rect x="1" y="1" width="638" height="96" rx="6" fill="#0a171e" stroke="#294653" stroke-width="2"/>
+  <path d="M12 14v20" stroke="#fcd592" stroke-width="3"/>
+  <text x="28" y="35" fill="#fcd592" font-family="'Segoe UI', Arial, sans-serif" font-size="27" font-weight="700">Database</text>
+  <rect x="28" y="45" width="115" height="41" rx="4" fill="#10212b" stroke="#fcd592" stroke-opacity=".65"/>
+  <text x="85.5" y="75" fill="#f2fbff" font-family="'Segoe UI', Arial, sans-serif" font-size="29" font-weight="600" text-anchor="middle">MySQL</text>
+</svg>
