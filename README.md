@@ -38,10 +38,7 @@ I'm a sixth-semester Informatics Engineering student at Universitas Negeri Semar
 
 ## Tech Stack
 
-<img src="assets/stack-frontend.svg" width="640" alt="Frontend — HTML, CSS, JavaScript, React, and Tailwind CSS">
-<img src="assets/stack-backend.svg" width="640" alt="Backend — Go, PHP, and Node.js">
-<img src="assets/stack-database.svg" width="640" alt="Database — MySQL">
-<img src="assets/stack-languages.svg" width="640" alt="Other languages — C#, Kotlin, C++, and Python">
+<img src="assets/tech-stack.svg" width="640" alt="Frontend: HTML, CSS, JavaScript, React, and Tailwind CSS. Backend: Go, PHP, and Node.js. Database: MySQL. Other languages: C#, Kotlin, C++, and Python.">
 
 ## Next to Learn
 
@@ -55,7 +52,7 @@ I plan to learn **TypeScript**.
 
 ## GitHub Activity
 
-<img src="https://streak-stats.demolab.com/?user=fkhdz&amp;theme=dark&amp;background=0A171E&amp;border=294653&amp;stroke=294653&amp;ring=67E8F9&amp;fire=67E8F9&amp;currStreakNum=F2FBFF&amp;currStreakLabel=67E8F9&amp;sideNums=F2FBFF&amp;sideLabels=F2FBFF&amp;dates=BED2DD&amp;disable_animations=true&amp;border_radius=4" width="495" alt="GitHub activity — Total contributions, current streak, and longest streak">
+<img src="https://streak-stats.demolab.com/?user=fkhdz&amp;theme=dark&amp;background=17110E&amp;border=825B32&amp;stroke=825B32&amp;ring=FFD184&amp;fire=FFD184&amp;currStreakNum=FFF5E7&amp;currStreakLabel=FFD184&amp;sideNums=FFF5E7&amp;sideLabels=FFF5E7&amp;dates=E0C7A8&amp;disable_animations=true&amp;border_radius=4" width="495" alt="GitHub activity — Total contributions, current streak, and longest streak">
 
 [View my GitHub profile and contribution graph](https://github.com/fkhdz?tab=overview)
 
