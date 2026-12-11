@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="24" viewBox="0 0 640 24" role="img" aria-labelledby="title">
   <title id="title">Section divider</title>
-  <path d="M2 12H282L294 5H346L358 12H638" fill="none" stroke="#527581" stroke-width="2"/>
-  <path d="M310 5h20" fill="none" stroke="#1b8799" stroke-width="3"/>
+  <path d="M3 12H282L294 5H346L358 12H637" fill="none" stroke="#825b32" stroke-width="2"/>
+  <path d="M309 5h22" fill="none" stroke="#b0793d" stroke-width="3"/>
 </svg>

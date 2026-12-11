@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="108" viewBox="0 0 300 108" role="img" aria-labelledby="title">
   <title id="title">MBG Workspace — PHP · MySQL · Tailwind</title>
-  <path d="M1 1H284L299 16V107H16L1 92Z" fill="#0a171e" stroke="#294653" stroke-width="2"/>
-  <path d="M13 29V13H29" stroke="#67e8f9" stroke-width="2" fill="none"/>
-  <path d="M16 68H284" stroke="#294653"/>
-  <path d="M268 34l13-13m-10 0h10v10" stroke="#67e8f9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-  <text x="16" y="56" fill="#f2fbff" font-family="'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700">MBG Workspace</text>
-  <text x="16" y="94" fill="#67e8f9" font-family="'Segoe UI', Arial, sans-serif" font-size="23" font-weight="600">PHP · MySQL · Tailwind</text>
+  <path d="M1 1H285L299 15V107H15L1 93Z" fill="#17110e" stroke="#825b32" stroke-width="2"/>
+  <path d="M13 30V13H30M269 99H290V80" stroke="#ffd184" fill="none" stroke-width="1.5"/>
+  <path d="M16 68H284" stroke="#825b32" stroke-opacity=".75"/>
+  <path d="M269 26l11-11m-8 0h8v8" stroke="#ffd184" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="16" y="56" fill="#fff5e7" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start">MBG Workspace</text>
+  <text x="16" y="94" fill="#ffd184" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" text-anchor="start">PHP · MySQL · Tailwind</text>
 </svg>
