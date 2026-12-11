@@ -54,6 +54,8 @@ I plan to learn **TypeScript**.
 
 <img src="https://streak-stats.demolab.com/?user=fkhdz&amp;theme=dark&amp;background=17110E&amp;border=825B32&amp;stroke=825B32&amp;ring=FFD184&amp;fire=FFD184&amp;currStreakNum=FFF5E7&amp;currStreakLabel=FFD184&amp;sideNums=FFF5E7&amp;sideLabels=FFF5E7&amp;dates=E0C7A8&amp;disable_animations=true&amp;border_radius=4" width="495" alt="GitHub activity — Total contributions, current streak, and longest streak">
 
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=fkhdz&amp;days=31&amp;custom_title=Contribution%20Activity&amp;bg_color=17110E&amp;color=E0C7A8&amp;title_color=FFD184&amp;line=FFD184&amp;point=FFF5E7&amp;area=true&amp;area_color=AD7038&amp;border_color=825B32&amp;radius=8&amp;height=315" width="640" alt="Line chart of fkhdz’s daily GitHub contributions over the last 31 days">
+
 [View my GitHub profile and contribution graph](https://github.com/fkhdz?tab=overview)
 
 ## Connect
