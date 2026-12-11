@@ -4,21 +4,28 @@ I'm a sixth-semester Informatics Engineering student at Universitas Negeri Semar
 
 ## Featured Projects
 
-<a href="https://github.com/fkhdz/Project-Website-TEMUKAN"><img src="assets/project-temukan.svg" width="640" alt="TEMUKAN repository — Lost-and-found web prototype for FEB UNNES — React, Tailwind CSS, and Vite"></a>
-
-Built the prototype independently, including search and filters, report forms, simulated messaging, and the claim workflow.
-
-<a href="https://github.com/fkhdz/Project-KelolaDapurIbu"><img src="assets/project-dapur-ibu.svg" width="640" alt="Dapur Ibu repository — Catering production planning and inventory — Go, MySQL, and Bootstrap"></a>
-
-Owned the orders module in a team project, including the order pages and a rule that locks edits starting two days before the event.
-
-<a href="https://github.com/fkhdz/Project-Web-ProfileDesaPaguyanganBumiayu"><img src="assets/project-paguyangan.svg" width="640" alt="Paguyangan Village Portal repository — Public village portal and infrastructure reporting — PHP, MySQL, and JavaScript"></a>
-
-Focused on backend and database work for infrastructure reports, from resident submissions through staff status updates. Also helped with deployment and frontend work.
-
-<a href="https://github.com/fkhdz/Project-MBG-Workspace"><img src="assets/project-mbg.svg" width="640" alt="MBG Workspace repository — Logistics and distribution for meal programs — PHP, MySQL, and Tailwind CSS"></a>
-
-Contributed to the aid package, distribution, and reporting modules.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fkhdz/Project-Website-TEMUKAN"><img src="assets/project-temukan.svg" width="300" alt="TEMUKAN repository — React, Tailwind CSS, and Vite"></a>
+      <p><strong>Lost-and-found web prototype for FEB UNNES.</strong> I built it independently, including search and filters, report forms, simulated messaging, and the claim workflow.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fkhdz/Project-KelolaDapurIbu"><img src="assets/project-dapur-ibu.svg" width="300" alt="Dapur Ibu repository — Go, MySQL, and Bootstrap"></a>
+      <p><strong>Catering production planning and inventory.</strong> I owned the orders module in a team project, including the pages and the rule that locks edits two days before an event.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fkhdz/Project-Web-ProfileDesaPaguyanganBumiayu"><img src="assets/project-paguyangan.svg" width="300" alt="Paguyangan Village Portal repository — PHP, MySQL, and JavaScript"></a>
+      <p><strong>Public village portal and infrastructure reporting.</strong> I worked on the backend and database for resident submissions and staff updates, and helped with deployment and frontend work.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fkhdz/Project-MBG-Workspace"><img src="assets/project-mbg.svg" width="300" alt="MBG Workspace repository — PHP, MySQL, and Tailwind CSS"></a>
+      <p><strong>Logistics and distribution for meal programs.</strong> I contributed to the aid package, distribution, and reporting modules.</p>
+    </td>
+  </tr>
+</table>
 
 ## Collaboration
 
