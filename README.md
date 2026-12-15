@@ -1,4 +1,4 @@
-<h1><img src="assets/terminal-header.svg" width="760" alt="Fiko Hilmy Dzaky — Web Development and Software Engineering — Seeking Internship. GitHub profile panel showing account age, location, university, public repositories, and 12-month activity."></h1>
+<h1><img src="assets/terminal-header.svg?v=profile-stats" width="760" alt="Fiko Hilmy Dzaky — Web Development and Software Engineering — Seeking Internship. GitHub profile panel showing account age, location, university, public repositories, and 12-month activity."></h1>
 
 I'm a sixth-semester Informatics Engineering student at Universitas Negeri Semarang seeking an internship in **Web Development** or **Software Engineering**.
 
