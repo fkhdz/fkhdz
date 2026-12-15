@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="162" viewBox="0 0 640 162" role="img" aria-labelledby="title description">
   <title id="title">Contribution Calendar</title>
-  <desc id="description">91 contributions from 2025-12-16 to 2026-12-15. Each cell is one day; brighter cyan represents more contributions.</desc>
+  <desc id="description">92 contributions from 2025-12-16 to 2026-12-15. Each cell is one day; brighter cyan represents more contributions.</desc>
   <style>
           .beam { opacity: 0; }
           @media (prefers-reduced-motion: no-preference) {
@@ -407,7 +407,7 @@
     <rect x="596.1" y="121.6" width="8.6" height="8.6" rx="2" fill="#172839"><title>2026-12-12: 0 contributions</title></rect>
     <rect x="607.2" y="55.0" width="8.6" height="8.6" rx="2" fill="#172839"><title>2026-12-13: 0 contributions</title></rect>
     <rect x="607.2" y="66.1" width="8.6" height="8.6" rx="2" fill="#172839"><title>2026-12-14: 0 contributions</title></rect>
-    <rect x="607.2" y="77.2" width="8.6" height="8.6" rx="2" fill="#1d516c" class="active" style="--delay:7.696s"><title>2026-12-15: 2 contributions</title></rect>
+    <rect x="607.2" y="77.2" width="8.6" height="8.6" rx="2" fill="#287e9e" class="active" style="--delay:7.696s"><title>2026-12-15: 3 contributions</title></rect>
     <text x="30" y="146" font-size="14">Last 12 months</text>
     <text x="486" y="146" font-size="13">Less</text>
     <text x="585" y="146" font-size="13">More</text>
