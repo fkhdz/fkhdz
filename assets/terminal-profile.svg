@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="572" viewBox="0 0 760 572" role="img" aria-labelledby="title details">
+  <title id="title">Fiko Hilmy Dzaky (@fkhdz) · Web Development and Software Engineering · Seeking Internship</title>
+  <desc id="details">GitHub account age 5y 6m 18d. Location Semarang City. Affiliation Universitas Negeri Semarang. 8 public repositories. In the last 12 months, 79 commits and 92 contributions.</desc>
+  <rect x="1" y="1" width="758" height="570" rx="12" fill="#09111c" stroke="#30465e" stroke-width="2"/>
+  <path d="M13 2H747Q758 2 758 13V37H2V13Q2 2 13 2Z" fill="#101d2d"/>
+  <path d="M2 38H758M501 38V284" stroke="#30465e"/>
+  <g font-family="Consolas, Liberation Mono, Courier New, monospace" font-size="16">
+    <circle cx="23" cy="20" r="4" fill="#72e3ff"/>
+    <circle cx="39" cy="20" r="4" fill="#5c84ab"/>
+    <circle cx="55" cy="20" r="4" fill="#30465e"/>
+    <text x="76" y="26" fill="#a9bed5">fkhdz@github:~</text>
+    <text x="30" y="78" fill="#72e3ff">$ whoami</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="28" y="135" fill="#e7f1fc" font-size="48" font-weight="700">Fiko Hilmy Dzaky</text>
+    <text x="30" y="176" fill="#e7f1fc" font-size="27" font-weight="600">Web Development</text>
+    <text x="30" y="208" fill="#a9bed5" font-size="27">Software Engineering</text>
+  </g>
+  <rect x="30" y="230" width="253" height="33" rx="5" fill="#102b3a" stroke="#366479"/>
+  <text x="44" y="252" font-family="Consolas, Liberation Mono, Courier New, monospace" font-size="18" fill="#72e3ff">Seeking Internship</text>
+  <rect x="516" y="51" width="228" height="218" rx="6" fill="#0b1623" stroke="#30465e"/>
+  <g fill="#72e3ff" font-family="Consolas, Liberation Mono, Courier New, monospace" font-size="10.5" xml:space="preserve" aria-hidden="true">
+    <text x="525" y="71.00">******++++++*++=#%%%%%%%%%%%%%%%%</text>
+    <text x="525" y="77.66">****++++++=-----+*#%%%%%%%%%%%%%%</text>
+    <text x="525" y="84.32">******+++:  .  .:-*%%%%%%%%%%%%%%</text>
+    <text x="525" y="90.98">******++-  :--  .:=%%%%%%%%%%%%%%</text>
+    <text x="525" y="97.64">**++++++-:+==-: .:=#%%%%%%%%%%%%%</text>
+    <text x="525" y="104.30">**+++++==+*++--:.:=#%%%%%%%%%%%%%</text>
+    <text x="525" y="110.96">****+++===*++--:::=#%%%%%%%%%%%%%</text>
+    <text x="525" y="117.62">*+*+++++=:=++-. ..=#%%%%%%%%%%%%%</text>
+    <text x="525" y="124.28">*+++++=-. -+-.   .:*%%%%%%%%%%%%%</text>
+    <text x="525" y="130.94">**++=:.    ::.. ..:-#@%%%%%%%%%%%</text>
+    <text x="525" y="137.60">+++=:...     .: :::::+%%%%%%%%%%%</text>
+    <text x="525" y="144.26">++=--:....   ::.::::. :*##%%%%%%%</text>
+    <text x="525" y="150.92">+==--.::...  ::  .---:..--=*#%%%%</text>
+    <text x="525" y="157.58">+==-:... .. ::.   .:==-:.:-=+*#%%</text>
+    <text x="525" y="164.24">===+::.   .  ..    .:=--.:=*+*#%%</text>
+    <text x="525" y="170.90">=---:..   .   .   ..=+--..-*#**#%</text>
+    <text x="525" y="177.56">--::-.    .      ..-=+=-. .=####%</text>
+    <text x="525" y="184.22">==.::.    .     .::-.=--: .:+#%#%</text>
+    <text x="525" y="190.88">==.::.  ...    .::...=--:...-*%%%</text>
+    <text x="525" y="197.54">--::-:   ..    ..:. .==::...:=#%%</text>
+    <text x="525" y="204.20">--:-+=:. ..   ...... :-..:...-+%%</text>
+    <text x="525" y="210.86">-:::-==-. . .: ....  .::.:...:=#%</text>
+    <text x="525" y="217.52">::...:==-.            :..:....-+#</text>
+    <text x="525" y="224.18">.......:==:           .:.:....:=*</text>
+    <text x="525" y="230.84">... .:. .:=-.          :.::....:=</text>
+    <text x="525" y="237.50">........  .--.         .:::..:.:-</text>
+    <text x="525" y="244.16">... ::..   .-:.         .:.....:-</text>
+    <text x="525" y="250.82">.  .::..    ....        ..-- .-:-</text>
+    <text x="525" y="257.48">.. .::..                 -%#=-=::</text>
+  </g>
+
+  <path d="M2 286H758M26 429H734" stroke="#30465e"/>
+  <g stroke="#54708a" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round" aria-hidden="true">
+    <path d="M156 327H227M158 367H227M220 407H227"/>
+  </g>
+  <g font-family="Consolas, Liberation Mono, Courier New, monospace" font-size="26" fill="#72e3ff">
+    <text x="30" y="334">Uptime</text>
+    <text x="30" y="374">Location</text>
+    <text x="30" y="414">Affiliation</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="29" fill="#e7f1fc">
+    <text x="244" y="334">5y 6m 18d</text>
+    <text x="244" y="374">Semarang City</text>
+    <text x="244" y="414">Universitas Negeri Semarang</text>
+  </g>
+  <path d="M258 449V532M502 449V532" stroke="#30465e"/>
+  <g text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">
+    <g fill="#a9bed5" font-size="27">
+      <text x="137" y="470">Public repos</text>
+      <text x="380" y="470">Commits</text>
+      <text x="623" y="470">Contributions</text>
+    </g>
+    <g fill="#72e3ff" font-size="40" font-weight="700">
+      <text x="137" y="519">8</text>
+      <text x="380" y="519">79</text>
+      <text x="623" y="519">92</text>
+    </g>
+    <text x="502" y="550" fill="#a9bed5" font-size="24">Last 12 months</text>
+  </g>
+</svg>
