@@ -1,9 +1,11 @@
-name: Refresh contribution calendar
+name: Refresh profile stats and contribution calendar
 
 on:
   push:
     branches: [main]
-    paths: [.github/workflows/contribution-calendar.yml]
+    paths:
+      - .github/workflows/contribution-calendar.yml
+      - assets/terminal-header-template.svg
   schedule:
     - cron: '19 3 * * *'
   workflow_dispatch:
@@ -24,7 +26,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           ref: ${{ github.event.repository.default_branch }}
-      - name: Render the public contribution calendar
+      - name: Render the public profile stats and contribution calendar
         env:
           GH_TOKEN: ${{ github.token }}
           PROFILE_LOGIN: ${{ github.repository_owner }}
@@ -32,6 +34,7 @@ jobs:
           python3 - <<'PY'
           import json
           import os
+          from calendar import monthrange
           from datetime import date, datetime, timedelta, timezone
           from pathlib import Path
           from urllib.request import Request, urlopen
@@ -41,11 +44,16 @@ jobs:
                              'THIRD_QUARTILE', 'FOURTH_QUARTILE'), range(5)))
           MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
 
-          def get_contributions(login, token, start, now):
+          def get_profile(login, token, start, now):
               query = """
               query($login: String!, $from: DateTime!, $to: DateTime!) {
                 user(login: $login) {
+                  createdAt
+                  repositories(first: 1, privacy: PUBLIC, ownerAffiliations: [OWNER]) {
+                    totalCount
+                  }
                   contributionsCollection(from: $from, to: $to) {
+                    totalCommitContributions
                     contributionCalendar {
                       weeks { contributionDays { date contributionCount contributionLevel } }
                     }
@@ -72,7 +80,11 @@ jobs:
               if result.get('errors'):
                   messages = '; '.join(e['message'] for e in result['errors'])
                   raise RuntimeError(f'GitHub GraphQL returned errors: {messages}')
-              weeks = result['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
+              user = result['data']['user']
+              if user is None:
+                  raise RuntimeError(f'GitHub user {login} was not found')
+              recent = user['contributionsCollection']
+              weeks = recent['contributionCalendar']['weeks']
               days = {}
               for week in weeks:
                   for entry in week['contributionDays']:
@@ -81,7 +93,35 @@ jobs:
                           days[day] = (entry['contributionCount'], LEVELS[entry['contributionLevel']])
               if len(days) != (now.date() - start).days + 1:
                   raise RuntimeError('GitHub returned an incomplete contribution calendar')
-              return days
+              return user, days
+
+          def account_age(created, today):
+              def month_anniversary(months):
+                  year, month_index = divmod(created.year * 12 + created.month - 1 + months, 12)
+                  month = month_index + 1
+                  return date(year, month, min(created.day, monthrange(year, month)[1]))
+
+              months = (today.year - created.year) * 12 + today.month - created.month
+              if month_anniversary(months) > today:
+                  months -= 1
+              years, remaining_months = divmod(months, 12)
+              days = (today - month_anniversary(months)).days
+              return f'{years}y {remaining_months}m {days}d'
+
+          def render_header(template, user, days, today):
+              created = date.fromisoformat(user['createdAt'][:10])
+              values = {
+                  'UPTIME': account_age(created, today),
+                  'REPOS': f"{user['repositories']['totalCount']:,}",
+                  'COMMITS': f"{user['contributionsCollection']['totalCommitContributions']:,}",
+                  'CONTRIBUTIONS': f'{sum(count for count, _ in days.values()):,}',
+              }
+              for key, value in values.items():
+                  marker = '{{' + key + '}}'
+                  if marker not in template:
+                      raise RuntimeError(f'Header template is missing {marker}')
+                  template = template.replace(marker, value)
+              return template
 
           def render_calendar(days, start, end):
               day_offset = (start.weekday() + 1) % 7
@@ -143,17 +183,20 @@ jobs:
           if __name__ == '__main__':
               now = datetime.now(timezone.utc)
               start = now.date() - timedelta(days=364)
-              days = get_contributions(os.environ['PROFILE_LOGIN'], os.environ['GH_TOKEN'], start, now)
-              output = Path('assets/terminal-calendar.svg')
-              output.parent.mkdir(exist_ok=True)
-              output.write_text(render_calendar(days, start, now.date()), encoding='utf-8')
+              user, days = get_profile(os.environ['PROFILE_LOGIN'], os.environ['GH_TOKEN'], start, now)
+              assets = Path('assets')
+              template = (assets / 'terminal-header-template.svg').read_text(encoding='utf-8')
+              header = render_header(template, user, days, now.date())
+              calendar = render_calendar(days, start, now.date())
+              (assets / 'terminal-header.svg').write_text(header, encoding='utf-8')
+              (assets / 'terminal-calendar.svg').write_text(calendar, encoding='utf-8')
           PY
-      - name: Publish the generated SVG
+      - name: Publish the generated SVGs
         run: |
-          git add -- assets/terminal-calendar.svg
-          if git diff --cached --quiet -- assets/terminal-calendar.svg; then
+          git add -- assets/terminal-header.svg assets/terminal-calendar.svg
+          if git diff --cached --quiet -- assets/terminal-header.svg assets/terminal-calendar.svg; then
             exit 0
           fi
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh contribution calendar'
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh profile stats and contributions'
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push origin "HEAD:$GITHUB_REF_NAME"
