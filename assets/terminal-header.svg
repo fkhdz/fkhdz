@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="286" viewBox="0 0 760 286" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="572" viewBox="0 0 760 572" role="img" aria-labelledby="title details">
   <title id="title">Fiko Hilmy Dzaky (@fkhdz) · Web Development and Software Engineering · Seeking Internship</title>
-  <rect x="1" y="1" width="758" height="284" rx="12" fill="#09111c" stroke="#30465e" stroke-width="2"/>
+  <desc id="details">GitHub account age 5y 6m 18d. Location Semarang City. Affiliation Universitas Negeri Semarang. 8 public repositories. In the last 12 months, 79 commits and 92 contributions.</desc>
+  <rect x="1" y="1" width="758" height="570" rx="12" fill="#09111c" stroke="#30465e" stroke-width="2"/>
   <path d="M13 2H747Q758 2 758 13V37H2V13Q2 2 13 2Z" fill="#101d2d"/>
   <path d="M2 38H758M501 38V284" stroke="#30465e"/>
   <g font-family="Consolas, Liberation Mono, Courier New, monospace" font-size="16">
@@ -48,5 +49,34 @@
     <text x="525" y="244.16">... ::..   .-:.         .:.....:-</text>
     <text x="525" y="250.82">.  .::..    ....        ..-- .-:-</text>
     <text x="525" y="257.48">.. .::..                 -%#=-=::</text>
+  </g>
+
+  <path d="M2 286H758M26 429H734" stroke="#30465e"/>
+  <g stroke="#54708a" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round" aria-hidden="true">
+    <path d="M156 327H227M158 367H227M220 407H227"/>
+  </g>
+  <g font-family="Consolas, Liberation Mono, Courier New, monospace" font-size="26" fill="#72e3ff">
+    <text x="30" y="334">Uptime</text>
+    <text x="30" y="374">Location</text>
+    <text x="30" y="414">Affiliation</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="29" fill="#e7f1fc">
+    <text x="244" y="334">5y 6m 18d</text>
+    <text x="244" y="374">Semarang City</text>
+    <text x="244" y="414">Universitas Negeri Semarang</text>
+  </g>
+  <path d="M258 449V532M502 449V532" stroke="#30465e"/>
+  <g text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">
+    <g fill="#a9bed5" font-size="27">
+      <text x="137" y="470">Public repos</text>
+      <text x="380" y="470">Commits</text>
+      <text x="623" y="470">Contributions</text>
+    </g>
+    <g fill="#72e3ff" font-size="40" font-weight="700">
+      <text x="137" y="519">8</text>
+      <text x="380" y="519">79</text>
+      <text x="623" y="519">92</text>
+    </g>
+    <text x="502" y="550" fill="#a9bed5" font-size="24">Last 12 months</text>
   </g>
 </svg>
