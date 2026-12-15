@@ -1,0 +1,159 @@
+name: Refresh contribution calendar
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/contribution-calendar.yml]
+  schedule:
+    - cron: '19 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-contribution-calendar
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Render the public contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from datetime import date, datetime, timedelta, timezone
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+
+          COLORS = ('#302319', '#815323', '#af752e', '#e0a74b', '#ffe0a0')
+          LEVELS = dict(zip(('NONE', 'FIRST_QUARTILE', 'SECOND_QUARTILE',
+                             'THIRD_QUARTILE', 'FOURTH_QUARTILE'), range(5)))
+          MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
+
+          def get_contributions(login, token, start, now):
+              query = """
+              query($login: String!, $from: DateTime!, $to: DateTime!) {
+                user(login: $login) {
+                  contributionsCollection(from: $from, to: $to) {
+                    contributionCalendar {
+                      weeks { contributionDays { date contributionCount contributionLevel } }
+                    }
+                  }
+                }
+              }
+              """
+              variables = {
+                  'login': login,
+                  'from': f'{start.isoformat()}T00:00:00Z',
+                  'to': now.isoformat().replace('+00:00', 'Z'),
+              }
+              request = Request(
+                  'https://api.github.com/graphql',
+                  data=json.dumps({'query': query, 'variables': variables}).encode(),
+                  headers={
+                      'Authorization': f'Bearer {token}',
+                      'Content-Type': 'application/json',
+                      'User-Agent': 'Profile-Contribution-Calendar',
+                  },
+              )
+              with urlopen(request, timeout=25) as response:
+                  result = json.load(response)
+              if result.get('errors'):
+                  messages = '; '.join(e['message'] for e in result['errors'])
+                  raise RuntimeError(f'GitHub GraphQL returned errors: {messages}')
+              weeks = result['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
+              days = {}
+              for week in weeks:
+                  for entry in week['contributionDays']:
+                      day = date.fromisoformat(entry['date'])
+                      if start <= day <= now.date():
+                          days[day] = (entry['contributionCount'], LEVELS[entry['contributionLevel']])
+              if len(days) != (now.date() - start).days + 1:
+                  raise RuntimeError('GitHub returned an incomplete contribution calendar')
+              return days
+
+          def render_calendar(days, start, end):
+              day_offset = (start.weekday() + 1) % 7
+              total = sum(count for count, _ in days.values())
+              svg = [
+                  '<svg xmlns="http://www.w3.org/2000/svg" width="640" height="162" viewBox="0 0 640 162" role="img" aria-labelledby="title description">',
+                  '  <title id="title">Contribution Calendar</title>',
+                  f'  <desc id="description">{total} contributions from {start} to {end}. Each cell is one day; brighter amber represents more contributions.</desc>',
+                  '''  <style>
+                    .beam { opacity: 0; }
+                    @media (prefers-reduced-motion: no-preference) {
+                      .beam { animation: sweep 10s linear infinite; }
+                      .active { animation: pulse 10s ease-out infinite; animation-delay: var(--delay); }
+                      @keyframes sweep {
+                        0% { opacity: 0; transform: translateX(0); }
+                        5% { opacity: 1; }
+                        78% { opacity: 1; }
+                        85%, 100% { opacity: 0; transform: translateX(590px); }
+                      }
+                      @keyframes pulse {
+                        0%, 100% { filter: none; }
+                        4% { filter: brightness(1.38); }
+                        14% { filter: none; }
+                      }
+                    }
+                  </style>''',
+                  '''  <defs>
+                    <linearGradient id="scan">
+                      <stop stop-color="#ffd184" stop-opacity="0"/>
+                      <stop offset=".5" stop-color="#ffd184" stop-opacity=".24"/>
+                      <stop offset="1" stop-color="#ffd184" stop-opacity="0"/>
+                    </linearGradient>
+                    <clipPath id="grid"><rect x="28" y="52" width="590" height="79"/></clipPath>
+                  </defs>''',
+                  '  <path d="M16 2H624L638 16V146L624 160H16L2 146V16Z" fill="#17110e" stroke="#825b32" stroke-width="2"/>',
+                  '  <path d="M15 31V14H33M607 148H625V131" fill="none" stroke="#ffd184" stroke-width="1.5"/>',
+                  '  <g font-family="Segoe UI, Arial, sans-serif" fill="#e0c7a8">',
+                  '    <text x="320" y="27" text-anchor="middle" font-size="22" font-weight="700" fill="#fff5e7">Contribution Calendar</text>',
+              ]
+              for index, (day, (count, level)) in enumerate(sorted(days.items())):
+                  week, row = divmod(day_offset + index, 7)
+                  x = 30 + week * 11.1
+                  y = 55 + row * 11.1
+                  if day.day == 1 and x <= 589:
+                      svg.append(f'    <text x="{x:.1f}" y="47" font-size="13">{MONTHS[day.month - 1]}</text>')
+                  pulse = f' class="active" style="--delay:{week * .148:.3f}s"' if level else ''
+                  svg.append(f'    <rect x="{x:.1f}" y="{y:.1f}" width="8.6" height="8.6" rx="2" fill="{COLORS[level]}"{pulse}><title>{day}: {count} contributions</title></rect>')
+              svg.extend([
+                  '    <text x="30" y="146" font-size="14">Last 12 months</text>',
+                  '    <text x="486" y="146" font-size="13">Less</text>',
+                  '    <text x="585" y="146" font-size="13">More</text>',
+                  *[f'    <rect x="{516 + i * 13}" y="137" width="9" height="9" rx="2" fill="{color}"/>' for i, color in enumerate(COLORS)],
+                  '  </g>',
+                  '  <g clip-path="url(#grid)" aria-hidden="true"><rect class="beam" x="17" y="52" width="26" height="79" fill="url(#scan)"/></g>',
+                  '</svg>',
+              ])
+              return '\n'.join(svg) + '\n'
+
+          if __name__ == '__main__':
+              now = datetime.now(timezone.utc)
+              start = now.date() - timedelta(days=364)
+              days = get_contributions(os.environ['PROFILE_LOGIN'], os.environ['GH_TOKEN'], start, now)
+              output = Path('assets/contribution-calendar.svg')
+              output.parent.mkdir(exist_ok=True)
+              output.write_text(render_calendar(days, start, now.date()), encoding='utf-8')
+          PY
+      - name: Publish the generated SVG
+        run: |
+          git add -- assets/contribution-calendar.svg
+          if git diff --cached --quiet -- assets/contribution-calendar.svg; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh contribution calendar'
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
