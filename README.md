@@ -7,21 +7,21 @@ I'm a sixth-semester Informatics Engineering student at Universitas Negeri Semar
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/fkhdz/Project-Website-TEMUKAN"><img src="assets/terminal-temukan.svg" width="358" alt="TEMUKAN repository — React, Tailwind CSS, and Vite"></a>
+      <a href="https://github.com/fkhdz/Project-Website-TEMUKAN"><picture><source media="(max-width: 575px)" srcset="assets/terminal-temukan-mobile.svg"><img src="assets/terminal-temukan.svg" width="358" alt="TEMUKAN repository — React, Tailwind CSS, and Vite"></picture></a>
       <p><strong>Lost-and-found web prototype for FEB UNNES.</strong> I built it independently, including search and filters, report forms, simulated messaging, and the claim workflow.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/fkhdz/Project-KelolaDapurIbu"><img src="assets/terminal-dapur-ibu.svg" width="358" alt="Dapur Ibu repository — Go, MySQL, and Bootstrap"></a>
+      <a href="https://github.com/fkhdz/Project-KelolaDapurIbu"><picture><source media="(max-width: 575px)" srcset="assets/terminal-dapur-ibu-mobile.svg"><img src="assets/terminal-dapur-ibu.svg" width="358" alt="Dapur Ibu repository — Go, MySQL, and Bootstrap"></picture></a>
       <p><strong>Catering production planning and inventory.</strong> I owned the orders module in a team project, including the pages and the rule that locks edits two days before an event.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/fkhdz/Project-Web-ProfileDesaPaguyanganBumiayu"><img src="assets/terminal-paguyangan.svg" width="358" alt="Paguyangan Village Portal repository — PHP, MySQL, and JavaScript"></a>
+      <a href="https://github.com/fkhdz/Project-Web-ProfileDesaPaguyanganBumiayu"><picture><source media="(max-width: 575px)" srcset="assets/terminal-paguyangan-mobile.svg"><img src="assets/terminal-paguyangan.svg" width="358" alt="Paguyangan Village Portal repository — PHP, MySQL, and JavaScript"></picture></a>
       <p><strong>Public village portal and infrastructure reporting.</strong> I worked on the backend and database for resident submissions and staff updates, and helped with deployment and frontend work.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/fkhdz/Project-MBG-Workspace"><img src="assets/terminal-mbg.svg" width="358" alt="MBG Workspace repository — PHP, MySQL, and Tailwind CSS"></a>
+      <a href="https://github.com/fkhdz/Project-MBG-Workspace"><picture><source media="(max-width: 575px)" srcset="assets/terminal-mbg-mobile.svg"><img src="assets/terminal-mbg.svg" width="358" alt="MBG Workspace repository — PHP, MySQL, and Tailwind CSS"></picture></a>
       <p><strong>Logistics and distribution for meal programs.</strong> I contributed to the aid package, distribution, and reporting modules.</p>
     </td>
   </tr>
