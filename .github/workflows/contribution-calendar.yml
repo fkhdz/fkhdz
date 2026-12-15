@@ -36,7 +36,7 @@ jobs:
           from pathlib import Path
           from urllib.request import Request, urlopen
 
-          COLORS = ('#302319', '#815323', '#af752e', '#e0a74b', '#ffe0a0')
+          COLORS = ('#172839', '#1d516c', '#287e9e', '#39b1ce', '#9befff')
           LEVELS = dict(zip(('NONE', 'FIRST_QUARTILE', 'SECOND_QUARTILE',
                              'THIRD_QUARTILE', 'FOURTH_QUARTILE'), range(5)))
           MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
@@ -89,7 +89,7 @@ jobs:
               svg = [
                   '<svg xmlns="http://www.w3.org/2000/svg" width="640" height="162" viewBox="0 0 640 162" role="img" aria-labelledby="title description">',
                   '  <title id="title">Contribution Calendar</title>',
-                  f'  <desc id="description">{total} contributions from {start} to {end}. Each cell is one day; brighter amber represents more contributions.</desc>',
+                  f'  <desc id="description">{total} contributions from {start} to {end}. Each cell is one day; brighter cyan represents more contributions.</desc>',
                   '''  <style>
                     .beam { opacity: 0; }
                     @media (prefers-reduced-motion: no-preference) {
@@ -110,16 +110,16 @@ jobs:
                   </style>''',
                   '''  <defs>
                     <linearGradient id="scan">
-                      <stop stop-color="#ffd184" stop-opacity="0"/>
-                      <stop offset=".5" stop-color="#ffd184" stop-opacity=".24"/>
-                      <stop offset="1" stop-color="#ffd184" stop-opacity="0"/>
+                      <stop stop-color="#72e3ff" stop-opacity="0"/>
+                      <stop offset=".5" stop-color="#72e3ff" stop-opacity=".24"/>
+                      <stop offset="1" stop-color="#72e3ff" stop-opacity="0"/>
                     </linearGradient>
                     <clipPath id="grid"><rect x="28" y="52" width="590" height="79"/></clipPath>
                   </defs>''',
-                  '  <path d="M16 2H624L638 16V146L624 160H16L2 146V16Z" fill="#17110e" stroke="#825b32" stroke-width="2"/>',
-                  '  <path d="M15 31V14H33M607 148H625V131" fill="none" stroke="#ffd184" stroke-width="1.5"/>',
-                  '  <g font-family="Segoe UI, Arial, sans-serif" fill="#e0c7a8">',
-                  '    <text x="320" y="27" text-anchor="middle" font-size="22" font-weight="700" fill="#fff5e7">Contribution Calendar</text>',
+                  '  <rect x="2" y="2" width="636" height="158" rx="9" fill="#09111c" stroke="#30465e" stroke-width="2"/>',
+                  '  <path d="M18 35H622" fill="none" stroke="#30465e"/>',
+                  '  <g font-family="Consolas, Liberation Mono, Courier New, monospace" fill="#a9bed5">',
+                  '    <text x="29" y="25" font-size="18" fill="#72e3ff">$ contributions --calendar</text>',
               ]
               for index, (day, (count, level)) in enumerate(sorted(days.items())):
                   week, row = divmod(day_offset + index, 7)
@@ -144,14 +144,14 @@ jobs:
               now = datetime.now(timezone.utc)
               start = now.date() - timedelta(days=364)
               days = get_contributions(os.environ['PROFILE_LOGIN'], os.environ['GH_TOKEN'], start, now)
-              output = Path('assets/contribution-calendar.svg')
+              output = Path('assets/terminal-calendar.svg')
               output.parent.mkdir(exist_ok=True)
               output.write_text(render_calendar(days, start, now.date()), encoding='utf-8')
           PY
       - name: Publish the generated SVG
         run: |
-          git add -- assets/contribution-calendar.svg
-          if git diff --cached --quiet -- assets/contribution-calendar.svg; then
+          git add -- assets/terminal-calendar.svg
+          if git diff --cached --quiet -- assets/terminal-calendar.svg; then
             exit 0
           fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh contribution calendar'
