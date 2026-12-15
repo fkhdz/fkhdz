@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "githubId": 84930989,
+  "username": "fkhdz",
+  "profileSlug": "terminal",
+  "profileName": "Cyan terminal",
+  "templateId": "native",
+  "widgets": [
+    {
+      "instanceId": "fkhdz-header",
+      "widgetId": "header",
+      "name": "GitHub identity",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 800,
+        "height": 90
+      },
+      "config": {
+        "backgroundColor": "#09111c",
+        "textColor": "#e7f1fc",
+        "accentColor": "#83dffc",
+        "borderColor": "#31465e"
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 0
+    },
+    {
+      "instanceId": "fkhdz-ascii-art",
+      "widgetId": "ascii-art",
+      "name": "ASCII portrait",
+      "position": {
+        "x": 0,
+        "y": 106
+      },
+      "size": {
+        "width": 264,
+        "height": 214
+      },
+      "config": {
+        "backgroundColor": "#09111c",
+        "textColor": "#e7f1fc",
+        "accentColor": "#83dffc",
+        "borderColor": "#31465e",
+        "detail": "medium",
+        "cols": 112,
+        "rows": 53,
+        "charset": "dense",
+        "edgeEnhance": true,
+        "lockAspectRatio": true
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 0
+    },
+    {
+      "instanceId": "fkhdz-terminal-info",
+      "widgetId": "terminal-info",
+      "name": "Terminal Info",
+      "position": {
+        "x": 280,
+        "y": 106
+      },
+      "size": {
+        "width": 520,
+        "height": 214
+      },
+      "config": {
+        "backgroundColor": "#09111c",
+        "textColor": "#e7f1fc",
+        "accentColor": "#83dffc",
+        "borderColor": "#31465e",
+        "headerColor": "#83dffc",
+        "labelColor": "#83dffc",
+        "dotColor": "#58718a",
+        "valueColor": "#e7f1fc",
+        "statsValColor": "#83dffc",
+        "dividerColor": "#31465e",
+        "showContactSection": false,
+        "customCompany": "Universitas Negeri Semarang",
+        "showStars": false,
+        "showFollowers": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 0
+    }
+  ],
+  "globalStyles": {
+    "backgroundColor": "#09111c",
+    "textColor": "#e7f1fc",
+    "accentColor": "#83dffc",
+    "borderColor": "#31465e",
+    "fontFamily": "Consolas, Menlo, monospace",
+    "borderRadius": 0,
+    "padding": 20,
+    "themeMode": "dark",
+    "templateStyle": "terminal"
+  },
+  "metadata": {
+    "createdAt": "2026-12-16T00:00:00Z",
+    "updatedAt": "2026-12-16T00:00:00Z",
+    "schemaVersion": 1,
+    "generatedBy": "manual"
+  }
+}
