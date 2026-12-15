@@ -36,7 +36,10 @@ I'm a sixth-semester Informatics Engineering student at Universitas Negeri Semar
 
 ## Tech Stack
 
-<img src="assets/terminal-stack.svg" width="760" alt="Frontend: HTML, CSS, JavaScript, React, and Tailwind CSS. Backend: Go, PHP, and Node.js. Database: MySQL. Other languages: C#, Kotlin, C++, and Python.">
+<picture>
+  <source media="(max-width: 767px)" srcset="assets/terminal-stack-mobile.svg">
+  <img src="assets/terminal-stack.svg" width="760" alt="Frontend: HTML, CSS, JavaScript, React, and Tailwind CSS. Backend: Go, PHP, and Node.js. Database: MySQL. Other languages: C#, Kotlin, C++, and Python.">
+</picture>
 
 ## Next to Learn
 
