@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="52" viewBox="0 0 148 52" role="img" aria-labelledby="title">
+  <title id="title">TEMUKAN — React / Tailwind CSS / Vite</title>
+  <rect x="1" y="1" width="146" height="50" rx="6" fill="#101d2d" stroke="#30465e" stroke-width="2"/>
+  <path d="M6 10V42" stroke="#72e3ff" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M132 15L139 8M134 8H139V13" fill="none" stroke="#72e3ff" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">
+    <text x="12" y="32">TEMUKAN</text>
+  </g>
+</svg>
