@@ -56,6 +56,8 @@ I plan to learn **TypeScript**.
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=fkhdz&amp;days=31&amp;custom_title=Contribution%20Activity&amp;bg_color=17110E&amp;color=E0C7A8&amp;title_color=FFD184&amp;line=FFD184&amp;point=FFF5E7&amp;area=true&amp;area_color=AD7038&amp;border_color=825B32&amp;radius=8&amp;height=315" width="640" alt="Line chart of fkhdz’s daily GitHub contributions over the last 31 days">
 
+<img src="assets/contribution-calendar.svg" width="640" alt="Contribution calendar for the last 12 months. Brighter amber cells indicate more contributions.">
+
 [View my GitHub profile and contribution graph](https://github.com/fkhdz?tab=overview)
 
 ## Connect
