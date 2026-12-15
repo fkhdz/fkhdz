@@ -1,4 +1,9 @@
-<h1><img src="assets/terminal-profile.svg" width="760" alt="Fiko Hilmy Dzaky — Web Development and Software Engineering — Seeking Internship. GitHub profile panel showing account age, location, university, public repositories, and 12-month activity."></h1>
+<h1>
+  <picture>
+    <source media="(max-width: 575px)" srcset="https://gitascii.com/api/fkhdz/terminal?template=native&amp;widgets=terminal-info">
+    <img src="https://gitascii.com/api/fkhdz/terminal?template=native&amp;widgets=header,ascii-art,terminal-info" width="800" alt="Fiko Hilmy Dzaky — GitAscii terminal card with account age, location, university, repositories, and commits">
+  </picture>
+</h1>
 
 I'm a sixth-semester Informatics Engineering student at Universitas Negeri Semarang seeking an internship in **Web Development** or **Software Engineering**.
 
