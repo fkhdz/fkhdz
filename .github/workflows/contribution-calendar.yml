@@ -188,13 +188,13 @@ jobs:
               template = (assets / 'terminal-header-template.svg').read_text(encoding='utf-8')
               header = render_header(template, user, days, now.date())
               calendar = render_calendar(days, start, now.date())
-              (assets / 'terminal-header.svg').write_text(header, encoding='utf-8')
+              (assets / 'terminal-profile.svg').write_text(header, encoding='utf-8')
               (assets / 'terminal-calendar.svg').write_text(calendar, encoding='utf-8')
           PY
       - name: Publish the generated SVGs
         run: |
-          git add -- assets/terminal-header.svg assets/terminal-calendar.svg
-          if git diff --cached --quiet -- assets/terminal-header.svg assets/terminal-calendar.svg; then
+          git add -- assets/terminal-profile.svg assets/terminal-calendar.svg
+          if git diff --cached --quiet -- assets/terminal-profile.svg assets/terminal-calendar.svg; then
             exit 0
           fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh profile stats and contributions'
