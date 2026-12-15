@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="216" viewBox="0 0 760 216" role="img" aria-labelledby="title">
+  <title id="title">Tech Stack</title>
+  <rect x="1" y="1" width="758" height="214" rx="9" fill="#09111c" stroke="#30465e" stroke-width="2"/>
+  <text x="23" y="29" fill="#72e3ff" font-family="Consolas, Liberation Mono, Courier New, monospace" font-size="18">$ cat tech-stack</text>
+  <path d="M22 40H738" stroke="#30465e" stroke-opacity=".62"/>
+  <text x="23" y="67" fill="#72e3ff" font-family="Consolas, Liberation Mono, Courier New, monospace" font-size="20">Frontend</text>
+  <rect x="160" y="47" width="74" height="29" rx="5" fill="#101d2d" stroke="#30465e"/>
+  <text x="197" y="68" text-anchor="middle" fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="20">HTML</text>
+  <rect x="242" y="47" width="64" height="29" rx="5" fill="#101d2d" stroke="#30465e"/>
+  <text x="274" y="68" text-anchor="middle" fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="20">CSS</text>
+  <rect x="314" y="47" width="132" height="29" rx="5" fill="#101d2d" stroke="#30465e"/>
+  <text x="380" y="68" text-anchor="middle" fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="20">JavaScript</text>
+  <rect x="454" y="47" width="84" height="29" rx="5" fill="#101d2d" stroke="#30465e"/>
+  <text x="496" y="68" text-anchor="middle" fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="20">React</text>
+  <rect x="546" y="47" width="150" height="29" rx="5" fill="#101d2d" stroke="#30465e"/>
+  <text x="621" y="68" text-anchor="middle" fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="20">Tailwind CSS</text>
+  <path d="M22 80H738" stroke="#30465e" stroke-opacity=".62"/>
+  <text x="23" y="107" fill="#9bc6ff" font-family="Consolas, Liberation Mono, Courier New, monospace" font-size="20">Backend</text>
+  <rect x="160" y="87" width="54" height="29" rx="5" fill="#101d2d" stroke="#30465e"/>
+  <text x="187" y="108" text-anchor="middle" fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="20">Go</text>
+  <rect x="222" y="87" width="62" height="29" rx="5" fill="#101d2d" stroke="#30465e"/>
+  <text x="253" y="108" text-anchor="middle" fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="20">PHP</text>
+  <rect x="292" y="87" width="96" height="29" rx="5" fill="#101d2d" stroke="#30465e"/>
+  <text x="340" y="108" text-anchor="middle" fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="20">Node.js</text>
+  <path d="M22 120H738" stroke="#30465e" stroke-opacity=".62"/>
+  <text x="23" y="147" fill="#8ce0dc" font-family="Consolas, Liberation Mono, Courier New, monospace" font-size="20">Database</text>
+  <rect x="160" y="127" width="83" height="29" rx="5" fill="#101d2d" stroke="#30465e"/>
+  <text x="201.5" y="148" text-anchor="middle" fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="20">MySQL</text>
+  <path d="M22 160H738" stroke="#30465e" stroke-opacity=".62"/>
+  <text x="23" y="187" fill="#c4bcff" font-family="Consolas, Liberation Mono, Courier New, monospace" font-size="20">Languages</text>
+  <rect x="160" y="167" width="54" height="29" rx="5" fill="#101d2d" stroke="#30465e"/>
+  <text x="187" y="188" text-anchor="middle" fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="20">C#</text>
+  <rect x="222" y="167" width="86" height="29" rx="5" fill="#101d2d" stroke="#30465e"/>
+  <text x="265" y="188" text-anchor="middle" fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="20">Kotlin</text>
+  <rect x="316" y="167" width="62" height="29" rx="5" fill="#101d2d" stroke="#30465e"/>
+  <text x="347" y="188" text-anchor="middle" fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="20">C++</text>
+  <rect x="386" y="167" width="91" height="29" rx="5" fill="#101d2d" stroke="#30465e"/>
+  <text x="431.5" y="188" text-anchor="middle" fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="20">Python</text>
+</svg>

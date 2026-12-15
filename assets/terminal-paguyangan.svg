@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="358" height="93" viewBox="0 0 358 93" role="img" aria-labelledby="title">
+  <title id="title">Paguyangan Village Portal — PHP / MySQL / JavaScript</title>
+  <rect x="1" y="1" width="356" height="91" rx="8" fill="#101d2d" stroke="#30465e" stroke-width="2"/>
+  <path d="M14 18V74" stroke="#72e3ff" stroke-width="3" stroke-linecap="round"/>
+  <text x="29" y="41" fill="#e7f1fc" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Paguyangan Village Portal</text>
+  <text x="29" y="68" fill="#a9bed5" font-family="Consolas, Liberation Mono, Courier New, monospace" font-size="16">PHP / MySQL / JavaScript</text>
+  <path d="M328 29L340 17M330 17H340V27" fill="none" stroke="#72e3ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
