@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="162" viewBox="0 0 640 162" role="img" aria-labelledby="title description">
   <title id="title">Contribution Calendar</title>
-  <desc id="description">107 contributions from 2025-12-17 to 2026-12-16. Each cell is one day; brighter cyan represents more contributions.</desc>
+  <desc id="description">107 contributions from 2025-12-18 to 2026-12-17. Each cell is one day; brighter cyan represents more contributions.</desc>
   <style>
           .beam { opacity: 0; }
           @media (prefers-reduced-motion: no-preference) {
@@ -31,7 +31,6 @@
   <path d="M18 35H622" fill="none" stroke="#30465e"/>
   <g font-family="Consolas, Liberation Mono, Courier New, monospace" fill="#a9bed5">
     <text x="29" y="25" font-size="18" fill="#72e3ff">$ contributions --calendar</text>
-    <rect x="30.0" y="88.3" width="8.6" height="8.6" rx="2" fill="#172839"><title>2025-12-17: 0 contributions</title></rect>
     <rect x="30.0" y="99.4" width="8.6" height="8.6" rx="2" fill="#172839"><title>2025-12-18: 0 contributions</title></rect>
     <rect x="30.0" y="110.5" width="8.6" height="8.6" rx="2" fill="#172839"><title>2025-12-19: 0 contributions</title></rect>
     <rect x="30.0" y="121.6" width="8.6" height="8.6" rx="2" fill="#172839"><title>2025-12-20: 0 contributions</title></rect>
@@ -408,6 +407,7 @@
     <rect x="607.2" y="66.1" width="8.6" height="8.6" rx="2" fill="#172839"><title>2026-12-14: 0 contributions</title></rect>
     <rect x="607.2" y="77.2" width="8.6" height="8.6" rx="2" fill="#1d516c" class="active" style="--delay:7.696s"><title>2026-12-15: 3 contributions</title></rect>
     <rect x="607.2" y="88.3" width="8.6" height="8.6" rx="2" fill="#9befff" class="active" style="--delay:7.696s"><title>2026-12-16: 15 contributions</title></rect>
+    <rect x="607.2" y="99.4" width="8.6" height="8.6" rx="2" fill="#172839"><title>2026-12-17: 0 contributions</title></rect>
     <text x="30" y="146" font-size="14">Last 12 months</text>
     <text x="486" y="146" font-size="13">Less</text>
     <text x="585" y="146" font-size="13">More</text>
