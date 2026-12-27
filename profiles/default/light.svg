@@ -521,7 +521,7 @@
 <text x="12" y="136" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. GitHub: </tspan><tspan fill="#6272a4">..............................</tspan><tspan fill="#f8f8f2"> github.com/fkhdz</tspan></text>
 <text x="12" y="162" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#44475a">─</tspan><tspan fill="#bd93f9"> GitHub Stats </tspan><tspan fill="#44475a">──────────────────────────────────────────</tspan></text>
 <text x="12" y="180" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Repos: </tspan><tspan fill="#6272a4">................</tspan><tspan fill="#8be9fd"> 8</tspan><tspan fill="#44475a"> | </tspan><tspan fill="#ff79c6">. Stars: </tspan><tspan fill="#6272a4">................</tspan><tspan fill="#8be9fd"> 0</tspan></text>
-<text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Commits: </tspan><tspan fill="#6272a4">............</tspan><tspan fill="#8be9fd"> 107</tspan><tspan fill="#44475a"> | </tspan><tspan fill="#ff79c6">. Followers: </tspan><tspan fill="#6272a4">............</tspan><tspan fill="#8be9fd"> 2</tspan></text>
+<text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Commits: </tspan><tspan fill="#6272a4">............</tspan><tspan fill="#8be9fd"> 109</tspan><tspan fill="#44475a"> | </tspan><tspan fill="#ff79c6">. Followers: </tspan><tspan fill="#6272a4">............</tspan><tspan fill="#8be9fd"> 2</tspan></text>
           </g>
         
   
@@ -1105,7 +1105,7 @@
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:1.098s" x="733.9318181818181" y="103.48484848484848" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-12-24: 0 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:1.143s" x="733.9318181818181" y="116.85606060606061" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-12-25: 0 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:1.188s" x="733.9318181818181" y="130.22727272727272" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-12-26: 0 contributions</title></rect>
-<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.936s" x="747.3030303030303" y="50" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-12-27: 0 contributions</title></rect>
+<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.936s" x="747.3030303030303" y="50" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-12-27: 2 contributions</title></rect>
 <text x="640.4469696969697" y="158.2" fill="#7d8590" font-size="10" text-anchor="end">Less</text>
 <rect x="646.4469696969697" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#161b22"/>
 <rect x="659.8181818181819" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#301934"/>
@@ -1115,9 +1115,9 @@
 <rect x="713.3030303030304" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#e894ef"/>
 <text x="758" y="158.2" fill="#7d8590" font-size="10" text-anchor="end">More</text>
 <line x1="0" y1="174.29545454545453" x2="780" y2="174.29545454545453" stroke="#252525" stroke-opacity="0.25"/>
-<text x="22" y="198.29545454545453" font-size="13" fill="#39d353"><tspan font-weight="700">107</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
+<text x="22" y="198.29545454545453" font-size="13" fill="#39d353"><tspan font-weight="700">109</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
 <text x="758" y="198.29545454545453" font-size="12" fill="#7d8590" text-anchor="end">Dec 28, 2025 &#8594; Dec 27, 2026</text>
-<text x="22" y="222.29545454545453" font-size="13" fill="#7d8590">current streak <tspan fill="#ffa657" font-weight="700">2 days</tspan><tspan fill="#7d8590">   &#183;   longest </tspan><tspan fill="#ffa657" font-weight="700">4 days</tspan></text>
+<text x="22" y="222.29545454545453" font-size="13" fill="#7d8590">current streak <tspan fill="#ffa657" font-weight="700">1 days</tspan><tspan fill="#7d8590">   &#183;   longest </tspan><tspan fill="#ffa657" font-weight="700">4 days</tspan></text>
 <text x="758" y="222.29545454545453" font-size="12" fill="#7d8590" text-anchor="end">best day <tspan fill="#f2cc60" font-weight="700">15</tspan> on Dec 16, 2026</text>
 </svg>
   
@@ -1191,7 +1191,7 @@
     <svg width="800" height="44" viewBox="0 0 800 48" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
       <defs>
         
-    <linearGradient id="grad-pill-github-241-2" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="grad-pill-github-33-2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"></stop>
 <stop offset="10%" stop-color="#111111"></stop>
 <stop offset="50%" stop-color="#eeeeee"></stop>
@@ -1202,7 +1202,7 @@
     </linearGradient>
   
 
-    <linearGradient id="grad-pill-linkedin-307-2" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="grad-pill-linkedin-139-2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"></stop>
 <stop offset="10%" stop-color="#111111"></stop>
 <stop offset="50%" stop-color="#eeeeee"></stop>
@@ -1213,7 +1213,7 @@
     </linearGradient>
   
 
-    <linearGradient id="grad-pill-gmail-373-2" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="grad-pill-gmail-333-2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"></stop>
 <stop offset="10%" stop-color="#111111"></stop>
 <stop offset="50%" stop-color="#eeeeee"></stop>
@@ -1224,7 +1224,7 @@
     </linearGradient>
   
 
-    <linearGradient id="grad-pill-discord-439-2" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="grad-pill-discord-551-2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"></stop>
 <stop offset="10%" stop-color="#111111"></stop>
 <stop offset="50%" stop-color="#eeeeee"></stop>
@@ -1235,7 +1235,7 @@
     </linearGradient>
   
 
-    <linearGradient id="grad-pill-instagram-505-2" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="grad-pill-instagram-665-2" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"></stop>
 <stop offset="10%" stop-color="#111111"></stop>
 <stop offset="50%" stop-color="#eeeeee"></stop>
@@ -1248,103 +1248,103 @@
       </defs>
       <g>
         
-    <g id="pill-github-241-2">
+    <g id="pill-github-33-2">
       <!-- Outer rotating gradient border -->
-      <rect x="241" y="2" width="54" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-github-241-2)" stroke-width="1.8" />
+      <rect x="33" y="2" width="94" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-github-33-2)" stroke-width="1.8" />
 
       <!-- Dark container background with subtle glow -->
-      <rect class="anim-target" x="242" y="3" width="52" height="42" rx="21" ry="21" fill="#141414"  style="animation-delay: 0ms; transform-origin: center;" />
+      <rect class="anim-target" x="34" y="3" width="92" height="42" rx="21" ry="21" fill="#141414"  style="animation-delay: 0ms; transform-origin: center;" />
 
       <!-- Inner highlight layer -->
-      <rect class="anim-target" x="242" y="3" width="52" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 27ms; transform-origin: center;" />
+      <rect class="anim-target" x="34" y="3" width="92" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 22ms; transform-origin: center;" />
 
       <!-- Icon & Text Content -->
-      <g transform="translate(259, 15) scale(1)">
+      <g transform="translate(47, 15) scale(1)">
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <path class="anim-target" fill="#ffffff" fill-rule="evenodd" clip-rule="evenodd" d="M9 1.5C4.858 1.5 1.5 4.858 1.5 9c0 3.314 2.149 6.126 5.13 7.12.375.068.513-.163.513-.361v-1.266c-2.087.454-2.527-.946-2.527-.946-.341-.867-.833-1.098-.833-1.098-.681-.466.052-.456.052-.456.753.053 1.15.773 1.15.773.67 1.147 1.756.816 2.184.624.068-.485.262-.816.476-1.003-1.666-.19-3.418-.833-3.418-3.708 0-.819.292-1.488.773-2.013-.078-.19-.335-.952.073-1.986 0 0 .63-.202 2.063.769.598-.166 1.24-.249 1.878-.252.637.003 1.279.086 1.878.252 1.432-.971 2.061-.769 2.061-.769.41 1.034.153 1.796.075 1.986.482.525.772 1.194.772 2.013 0 2.883-1.755 3.515-3.426 3.702.27.233.51.691.51 1.393v2.065c0 .201.136.433.517.359C14.354 15.122 16.5 12.312 16.5 9c0-4.142-3.358-7.5-7.5-7.5z" style="animation-delay: 55ms; transform-origin: center;" />
+          <path class="anim-target" fill="#ffffff" fill-rule="evenodd" clip-rule="evenodd" d="M9 1.5C4.858 1.5 1.5 4.858 1.5 9c0 3.314 2.149 6.126 5.13 7.12.375.068.513-.163.513-.361v-1.266c-2.087.454-2.527-.946-2.527-.946-.341-.867-.833-1.098-.833-1.098-.681-.466.052-.456.052-.456.753.053 1.15.773 1.15.773.67 1.147 1.756.816 2.184.624.068-.485.262-.816.476-1.003-1.666-.19-3.418-.833-3.418-3.708 0-.819.292-1.488.773-2.013-.078-.19-.335-.952.073-1.986 0 0 .63-.202 2.063.769.598-.166 1.24-.249 1.878-.252.637.003 1.279.086 1.878.252 1.432-.971 2.061-.769 2.061-.769.41 1.034.153 1.796.075 1.986.482.525.772 1.194.772 2.013 0 2.883-1.755 3.515-3.426 3.702.27.233.51.691.51 1.393v2.065c0 .201.136.433.517.359C14.354 15.122 16.5 12.312 16.5 9c0-4.142-3.358-7.5-7.5-7.5z" style="animation-delay: 44ms; transform-origin: center;" />
         </svg>
       </g>
-      
+      <text class="anim-target" x="73" y="29" text-anchor="start" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2" style="animation-delay: 67ms; transform-origin: center;">fkhdz</text>
     </g>
   
 
-    <g id="pill-linkedin-307-2">
+    <g id="pill-linkedin-139-2">
       <!-- Outer rotating gradient border -->
-      <rect x="307" y="2" width="54" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-linkedin-307-2)" stroke-width="1.8" />
+      <rect x="139" y="2" width="182" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-linkedin-139-2)" stroke-width="1.8" />
 
       <!-- Dark container background with subtle glow -->
-      <rect class="anim-target" x="308" y="3" width="52" height="42" rx="21" ry="21" fill="#002244"  style="animation-delay: 82ms; transform-origin: center;" />
+      <rect class="anim-target" x="140" y="3" width="180" height="42" rx="21" ry="21" fill="#002244"  style="animation-delay: 89ms; transform-origin: center;" />
 
       <!-- Inner highlight layer -->
-      <rect class="anim-target" x="308" y="3" width="52" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 109ms; transform-origin: center;" />
+      <rect class="anim-target" x="140" y="3" width="180" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 111ms; transform-origin: center;" />
 
       <!-- Icon & Text Content -->
-      <g transform="translate(325, 15) scale(1)">
+      <g transform="translate(153, 15) scale(1)">
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <path class="anim-target" fill="#0A66C2" d="M2.5 3.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm-1.5 2h3v11h-3v-11zm5 0h2.9v1.5h.1c.4-.8 1.4-1.7 3-1.7 3.2 0 3.8 2.1 3.8 4.8v6.4h-3v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.8h-3v-11z" style="animation-delay: 136ms; transform-origin: center;" />
+          <path class="anim-target" fill="#0A66C2" d="M2.5 3.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm-1.5 2h3v11h-3v-11zm5 0h2.9v1.5h.1c.4-.8 1.4-1.7 3-1.7 3.2 0 3.8 2.1 3.8 4.8v6.4h-3v-5.7c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.8h-3v-11z" style="animation-delay: 133ms; transform-origin: center;" />
         </svg>
       </g>
-      
+      <text class="anim-target" x="179" y="29" text-anchor="start" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2" style="animation-delay: 156ms; transform-origin: center;">Fiko Hilmy Dzaky</text>
     </g>
   
 
-    <g id="pill-gmail-373-2">
+    <g id="pill-gmail-333-2">
       <!-- Outer rotating gradient border -->
-      <rect x="373" y="2" width="54" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-gmail-373-2)" stroke-width="1.8" />
+      <rect x="333" y="2" width="206" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-gmail-333-2)" stroke-width="1.8" />
 
       <!-- Dark container background with subtle glow -->
-      <rect class="anim-target" x="374" y="3" width="52" height="42" rx="21" ry="21" fill="#331010"  style="animation-delay: 164ms; transform-origin: center;" />
+      <rect class="anim-target" x="334" y="3" width="204" height="42" rx="21" ry="21" fill="#331010"  style="animation-delay: 178ms; transform-origin: center;" />
 
       <!-- Inner highlight layer -->
-      <rect class="anim-target" x="374" y="3" width="52" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 191ms; transform-origin: center;" />
+      <rect class="anim-target" x="334" y="3" width="204" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 200ms; transform-origin: center;" />
 
       <!-- Icon & Text Content -->
-      <g transform="translate(391, 15) scale(1)">
+      <g transform="translate(347, 15) scale(1)">
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <path class="anim-target" fill="#EA4335" d="M1.5 4.5v9a1.5 1.5 0 0 0 1.5 1.5h1.5V8.25L9 11.25l4.5-3v6.75H15a1.5 1.5 0 0 0 1.5-1.5v-9L9 8.25 1.5 4.5z" style="animation-delay: 218ms; transform-origin: center;" /><path class="anim-target" fill="#FBBC05" d="M16.5 4.5V3A1.5 1.5 0 0 0 15 1.5h-1.5L9 4.5l4.5 3.75 3-3.75z" style="animation-delay: 245ms; transform-origin: center;" /><path class="anim-target" fill="#4285F4" d="M1.5 4.5l3 3.75L9 4.5 4.5 1.5H3A1.5 1.5 0 0 0 1.5 3v1.5z" style="animation-delay: 273ms; transform-origin: center;" />
+          <path class="anim-target" fill="#EA4335" d="M1.5 4.5v9a1.5 1.5 0 0 0 1.5 1.5h1.5V8.25L9 11.25l4.5-3v6.75H15a1.5 1.5 0 0 0 1.5-1.5v-9L9 8.25 1.5 4.5z" style="animation-delay: 222ms; transform-origin: center;" /><path class="anim-target" fill="#FBBC05" d="M16.5 4.5V3A1.5 1.5 0 0 0 15 1.5h-1.5L9 4.5l4.5 3.75 3-3.75z" style="animation-delay: 244ms; transform-origin: center;" /><path class="anim-target" fill="#4285F4" d="M1.5 4.5l3 3.75L9 4.5 4.5 1.5H3A1.5 1.5 0 0 0 1.5 3v1.5z" style="animation-delay: 267ms; transform-origin: center;" />
         </svg>
       </g>
-      
+      <text class="anim-target" x="373" y="29" text-anchor="start" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2" style="animation-delay: 289ms; transform-origin: center;">fikohilmy@gmail.com</text>
     </g>
   
 
-    <g id="pill-discord-439-2">
+    <g id="pill-discord-551-2">
       <!-- Outer rotating gradient border -->
-      <rect x="439" y="2" width="54" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-discord-439-2)" stroke-width="1.8" />
+      <rect x="551" y="2" width="102" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-discord-551-2)" stroke-width="1.8" />
 
       <!-- Dark container background with subtle glow -->
-      <rect class="anim-target" x="440" y="3" width="52" height="42" rx="21" ry="21" fill="#1a1d36"  style="animation-delay: 300ms; transform-origin: center;" />
+      <rect class="anim-target" x="552" y="3" width="100" height="42" rx="21" ry="21" fill="#1a1d36"  style="animation-delay: 311ms; transform-origin: center;" />
 
       <!-- Inner highlight layer -->
-      <rect class="anim-target" x="440" y="3" width="52" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 327ms; transform-origin: center;" />
+      <rect class="anim-target" x="552" y="3" width="100" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 333ms; transform-origin: center;" />
 
       <!-- Icon & Text Content -->
-      <g transform="translate(457, 15) scale(1)">
+      <g transform="translate(565, 15) scale(1)">
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <path class="anim-target" fill="#5865F2" d="M14.5 3.2s-1.3-.6-2.7-.8c-.2.3-.4.7-.5 1-1.4-.2-2.8-.2-4.2 0-.2-.3-.4-.7-.5-1-1.4.2-2.7.8-2.7.8-1.7 2.6-2.2 5.1-2 7.6 1.2.9 2.3 1.4 3.4 1.8.3-.4.5-.8.8-1.2-1.2-.4-1.7-1-1.7-1s.1.1.3.2c2.4 1.1 4.9 1.1 7.3 0 .2-.1.3-.2.3-.2s-.5.6-1.7 1c.3.4.5.8.8 1.2 1.1-.4 2.2-.9 3.4-1.8.3-2.9-.6-5.4-2-7.6zM6.5 9.5c-.7 0-1.3-.6-1.3-1.4s.6-1.4 1.3-1.4 1.3.6 1.3 1.4-.6 1.4-1.3 1.4zm5 0c-.7 0-1.3-.6-1.3-1.4s.6-1.4 1.3-1.4 1.3.6 1.3 1.4-.6 1.4-1.3 1.4z" style="animation-delay: 355ms; transform-origin: center;" />
+          <path class="anim-target" fill="#5865F2" d="M14.5 3.2s-1.3-.6-2.7-.8c-.2.3-.4.7-.5 1-1.4-.2-2.8-.2-4.2 0-.2-.3-.4-.7-.5-1-1.4.2-2.7.8-2.7.8-1.7 2.6-2.2 5.1-2 7.6 1.2.9 2.3 1.4 3.4 1.8.3-.4.5-.8.8-1.2-1.2-.4-1.7-1-1.7-1s.1.1.3.2c2.4 1.1 4.9 1.1 7.3 0 .2-.1.3-.2.3-.2s-.5.6-1.7 1c.3.4.5.8.8 1.2 1.1-.4 2.2-.9 3.4-1.8.3-2.9-.6-5.4-2-7.6zM6.5 9.5c-.7 0-1.3-.6-1.3-1.4s.6-1.4 1.3-1.4 1.3.6 1.3 1.4-.6 1.4-1.3 1.4zm5 0c-.7 0-1.3-.6-1.3-1.4s.6-1.4 1.3-1.4 1.3.6 1.3 1.4-.6 1.4-1.3 1.4z" style="animation-delay: 356ms; transform-origin: center;" />
         </svg>
       </g>
-      
+      <text class="anim-target" x="591" y="29" text-anchor="start" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2" style="animation-delay: 378ms; transform-origin: center;">fkhdz_</text>
     </g>
   
 
-    <g id="pill-instagram-505-2">
+    <g id="pill-instagram-665-2">
       <!-- Outer rotating gradient border -->
-      <rect x="505" y="2" width="54" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-instagram-505-2)" stroke-width="1.8" />
+      <rect x="665" y="2" width="102" height="44" rx="22" ry="22" fill="none" stroke="url(#grad-pill-instagram-665-2)" stroke-width="1.8" />
 
       <!-- Dark container background with subtle glow -->
-      <rect class="anim-target" x="506" y="3" width="52" height="42" rx="21" ry="21" fill="#2b0a2b"  style="animation-delay: 382ms; transform-origin: center;" />
+      <rect class="anim-target" x="666" y="3" width="100" height="42" rx="21" ry="21" fill="#2b0a2b"  style="animation-delay: 400ms; transform-origin: center;" />
 
       <!-- Inner highlight layer -->
-      <rect class="anim-target" x="506" y="3" width="52" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 409ms; transform-origin: center;" />
+      <rect class="anim-target" x="666" y="3" width="100" height="42" rx="21" ry="21" fill="rgba(255,255,255,0.03)"  style="animation-delay: 422ms; transform-origin: center;" />
 
       <!-- Icon & Text Content -->
-      <g transform="translate(523, 15) scale(1)">
+      <g transform="translate(679, 15) scale(1)">
         <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
-          <path class="anim-target" fill="#f5f5f5" d="M9 3.5c1.792 0 2.004.007 2.712.039.655.03 1.011.139 1.248.231.314.122.538.267.773.502.235.235.38.459.502.773.092.237.201.593.231 1.248.032.708.039.92.039 2.712s-.007 2.004-.039 2.712c-.03.655-.139 1.011-.231 1.248-.122.314-.267.538-.502.773-.235.235-.459.38-.773.502-.237.092-.593.201-1.248.231-.708.032-.92.039-2.712.039s-2.004-.007-2.712-.039c-.655-.03-1.011-.139-1.248-.231-.314-.122-.538-.267-.773-.502-.235-.235-.38-.459-.502-.773-.092-.237-.201-.593-.231-1.248C3.507 11.004 3.5 10.792 3.5 9s.007-2.004.039-2.712c.03-.655.139-1.011.231-1.248.122-.314.267-.538.502-.773.235-.235.459-.38.773-.502.237-.092.593-.201 1.248-.231.708-.032.92-.039 2.712-.039zm0-1.5c-1.823 0-2.051.008-2.766.04-.714.033-1.202.146-1.629.312a3.868 3.868 0 0 0-1.398.91 3.868 3.868 0 0 0-.91 1.398c-.166.427-.279.915-.312 1.629C2.008 6.949 2 7.177 2 9c0 1.823.008 2.051.04 2.766.033.714.146 1.202.312 1.629.166.427.387.79.91 1.398.523.523.886.744 1.398.91.427.166.915.279 1.629.312.715.032.943.04 2.766.04s2.051-.008 2.766-.04c.714-.033 1.202-.146 1.629-.312.427-.166.875-.387 1.398-.91.523-.523.744-.886.91-1.398.166-.427.279-.915.312-1.629.032-.715.04-.943.04-2.766s-.008-2.051-.04-2.766c-.033-.714-.146-1.202-.312-1.629a3.868 3.868 0 0 0-.91-1.398 3.868 3.868 0 0 0-1.398-.91c-.427-.166-.915-.279-1.629-.312C11.051 2.008 10.823 2 9 2zm0 3.414A3.586 3.586 0 1 0 12.586 9 3.586 3.586 0 0 0 9 5.414zm0 5.758A2.172 2.172 0 1 1 11.172 9 2.172 2.172 0 0 1 9 11.172zm3.727-6.07a.838.838 0 1 1-.838-.838.838.838 0 0 1 .838.838z" style="animation-delay: 436ms; transform-origin: center;" />
+          <path class="anim-target" fill="#f5f5f5" d="M9 3.5c1.792 0 2.004.007 2.712.039.655.03 1.011.139 1.248.231.314.122.538.267.773.502.235.235.38.459.502.773.092.237.201.593.231 1.248.032.708.039.92.039 2.712s-.007 2.004-.039 2.712c-.03.655-.139 1.011-.231 1.248-.122.314-.267.538-.502.773-.235.235-.459.38-.773.502-.237.092-.593.201-1.248.231-.708.032-.92.039-2.712.039s-2.004-.007-2.712-.039c-.655-.03-1.011-.139-1.248-.231-.314-.122-.538-.267-.773-.502-.235-.235-.38-.459-.502-.773-.092-.237-.201-.593-.231-1.248C3.507 11.004 3.5 10.792 3.5 9s.007-2.004.039-2.712c.03-.655.139-1.011.231-1.248.122-.314.267-.538.502-.773.235-.235.459-.38.773-.502.237-.092.593-.201 1.248-.231.708-.032.92-.039 2.712-.039zm0-1.5c-1.823 0-2.051.008-2.766.04-.714.033-1.202.146-1.629.312a3.868 3.868 0 0 0-1.398.91 3.868 3.868 0 0 0-.91 1.398c-.166.427-.279.915-.312 1.629C2.008 6.949 2 7.177 2 9c0 1.823.008 2.051.04 2.766.033.714.146 1.202.312 1.629.166.427.387.79.91 1.398.523.523.886.744 1.398.91.427.166.915.279 1.629.312.715.032.943.04 2.766.04s2.051-.008 2.766-.04c.714-.033 1.202-.146 1.629-.312.427-.166.875-.387 1.398-.91.523-.523.744-.886.91-1.398.166-.427.279-.915.312-1.629.032-.715.04-.943.04-2.766s-.008-2.051-.04-2.766c-.033-.714-.146-1.202-.312-1.629a3.868 3.868 0 0 0-.91-1.398 3.868 3.868 0 0 0-1.398-.91c-.427-.166-.915-.279-1.629-.312C11.051 2.008 10.823 2 9 2zm0 3.414A3.586 3.586 0 1 0 12.586 9 3.586 3.586 0 0 0 9 5.414zm0 5.758A2.172 2.172 0 1 1 11.172 9 2.172 2.172 0 0 1 9 11.172zm3.727-6.07a.838.838 0 1 1-.838-.838.838.838 0 0 1 .838.838z" style="animation-delay: 444ms; transform-origin: center;" />
         </svg>
       </g>
-      
+      <text class="anim-target" x="705" y="29" text-anchor="start" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="0.2" style="animation-delay: 467ms; transform-origin: center;">fkhdz_</text>
     </g>
   
       </g>

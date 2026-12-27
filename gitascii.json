@@ -11655,13 +11655,14 @@
         ],
         "animationType": "slide-down",
         "animationPreviewKey": 1,
-        "label_github": "https://github.com/fkhdz",
+        "label_github": "fkhdz",
         "renderMode": "multi",
         "customTitle": "",
-        "showText": false,
-        "label_linkedin": "https://www.linkedin.com/in/fiko-hilmy-dzaky-ap270406/",
+        "showText": true,
+        "label_linkedin": "Fiko Hilmy Dzaky",
         "label_gmail": "fikohilmy@gmail.com",
-        "label_instagram": "https://www.instagram.com/fkhdz_/"
+        "label_instagram": "fkhdz_",
+        "label_discord": "fkhdz_"
       },
       "locked": false,
       "visible": true,
@@ -11770,7 +11771,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798361421718_hqd1o",
-    "updatedAt": "2026-12-27T08:50:27.058Z"
+    "revision": "rev_1798361772565_f95oo",
+    "updatedAt": "2026-12-27T08:56:16.947Z"
   }
 }
