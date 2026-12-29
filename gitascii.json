@@ -11611,7 +11611,7 @@
       "name": "Asciiprofile-heatmap Widget",
       "position": {
         "x": 10,
-        "y": 1082
+        "y": 954
       },
       "size": {
         "width": 780,
@@ -11639,7 +11639,7 @@
       "name": "Codeweb-social-badge Widget",
       "position": {
         "x": 0,
-        "y": 1330
+        "y": 1202
       },
       "size": {
         "width": 800,
@@ -11674,7 +11674,7 @@
       "name": "Codeweb-minimal-badge Widget",
       "position": {
         "x": 0,
-        "y": 1382
+        "y": 1254
       },
       "size": {
         "width": 800,
@@ -11684,29 +11684,6 @@
       "locked": false,
       "visible": true,
       "zIndex": 9
-    },
-    {
-      "instanceId": "widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933",
-      "widgetId": "wrapped-eras",
-      "name": "Wrapped-eras Widget",
-      "position": {
-        "x": 16,
-        "y": 830
-      },
-      "size": {
-        "width": 768,
-        "height": 244
-      },
-      "config": {
-        "wrapLocale": "en",
-        "wrapPalette": "citrus",
-        "animationType": "scan-lines",
-        "animationPreviewKey": 4,
-        "animationEasing": "ease-out"
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 10
     },
     {
       "instanceId": "widget_eb25c822-0ffc-474b-85a8-e6856036caec",
@@ -11755,6 +11732,23 @@
       "locked": false,
       "visible": true,
       "zIndex": 11
+    },
+    {
+      "instanceId": "widget_a240c876-284a-4a31-bef4-76771c632906",
+      "widgetId": "f1-start-lights",
+      "name": "F1-start-lights Widget",
+      "position": {
+        "x": 16,
+        "y": 822
+      },
+      "size": {
+        "width": 768,
+        "height": 112
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 12
     }
   ],
   "globalStyles": {
@@ -11771,7 +11765,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798361772565_f95oo",
-    "updatedAt": "2026-12-27T08:56:16.947Z"
+    "revision": "rev_1798566480127_8eauc",
+    "updatedAt": "2026-12-29T17:48:02.959Z"
   }
 }

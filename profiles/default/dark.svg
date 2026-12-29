@@ -1,5 +1,5 @@
 
-<svg width="800" height="1442" viewBox="0 0 800 1442" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="800" height="1314" viewBox="0 0 800 1314" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Teko:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fira+Code:wght@300..700&amp;family=Inter+Tight:ital,wght@0,100..900;1,100..900&amp;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Outfit:wght@100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap');
 
@@ -29,8 +29,9 @@
     }
   </style>
 
-  <rect class="" width="800" height="1442" fill="#060606" rx="0" />
+  <rect class="" width="800" height="1314" fill="#060606" rx="0" />
 
+  
   
     <g transform="translate(0, 0)" id="widget-widget_1798359089461_0">
 
@@ -511,15 +512,15 @@
           </clipPath>
           <g clip-path="url(#typewriter-clip-widget_1798359089461_2-4)">
             <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#44475a">─</tspan><tspan fill="#bd93f9"> fkhdz@github </tspan><tspan fill="#44475a">──────────────────────────────────────────</tspan></text>
-<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Uptime: </tspan><tspan fill="#6272a4">......................</tspan><tspan fill="#f8f8f2"> 5 years, 7 months, 1 day</tspan></text>
+<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Uptime: </tspan><tspan fill="#6272a4">.....................</tspan><tspan fill="#f8f8f2"> 5 years, 7 months, 2 days</tspan></text>
 <text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Location: </tspan><tspan fill="#6272a4">...............................</tspan><tspan fill="#f8f8f2"> Semarang City</tspan></text>
 <text x="12" y="74" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Company: </tspan><tspan fill="#6272a4">....................</tspan><tspan fill="#f8f8f2"> Semarang State University</tspan></text>
-<text x="12" y="92" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Languages: </tspan><tspan fill="#6272a4">..................</tspan><tspan fill="#f8f8f2"> Python, Java, C#, PHP, Go</tspan></text>
+<text x="12" y="92" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Languages: </tspan><tspan fill="#6272a4">..................</tspan><tspan fill="#f8f8f2"> Go, Python, Java, C#, PHP</tspan></text>
 <text x="12" y="118" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#44475a">─</tspan><tspan fill="#bd93f9"> Contact </tspan><tspan fill="#44475a">───────────────────────────────────────────────</tspan></text>
 <text x="12" y="136" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. GitHub: </tspan><tspan fill="#6272a4">..............................</tspan><tspan fill="#f8f8f2"> github.com/fkhdz</tspan></text>
 <text x="12" y="162" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#44475a">─</tspan><tspan fill="#bd93f9"> GitHub Stats </tspan><tspan fill="#44475a">──────────────────────────────────────────</tspan></text>
-<text x="12" y="180" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Repos: </tspan><tspan fill="#6272a4">................</tspan><tspan fill="#8be9fd"> 8</tspan><tspan fill="#44475a"> | </tspan><tspan fill="#ff79c6">. Stars: </tspan><tspan fill="#6272a4">................</tspan><tspan fill="#8be9fd"> 0</tspan></text>
-<text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Commits: </tspan><tspan fill="#6272a4">............</tspan><tspan fill="#8be9fd"> 109</tspan><tspan fill="#44475a"> | </tspan><tspan fill="#ff79c6">. Followers: </tspan><tspan fill="#6272a4">............</tspan><tspan fill="#8be9fd"> 2</tspan></text>
+<text x="12" y="180" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Repos: </tspan><tspan fill="#6272a4">................</tspan><tspan fill="#8be9fd"> 9</tspan><tspan fill="#44475a"> | </tspan><tspan fill="#ff79c6">. Stars: </tspan><tspan fill="#6272a4">................</tspan><tspan fill="#8be9fd"> 0</tspan></text>
+<text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ff79c6">. Commits: </tspan><tspan fill="#6272a4">............</tspan><tspan fill="#8be9fd"> 111</tspan><tspan fill="#44475a"> | </tspan><tspan fill="#ff79c6">. Followers: </tspan><tspan fill="#6272a4">............</tspan><tspan fill="#8be9fd"> 2</tspan></text>
           </g>
         
   
@@ -593,43 +594,43 @@
     <text class="anim-target" x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2" style="animation-delay: 0ms; transform-origin: center;">[ TOP LANGUAGES ]</text>
     
       <g transform="translate(24, 48)">
-        <circle class="anim-target" cx="6" cy="8" r="4" fill="#4F5D95"  style="animation-delay: 23ms; transform-origin: center;" />
-        <text class="anim-target" x="18" y="14" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5" style="animation-delay: 46ms; transform-origin: center;">PHP</text>
-        <text class="anim-target" x="476" y="14" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 69ms; transform-origin: center;">27%</text>
+        <circle class="anim-target" cx="6" cy="8" r="4" fill="#00ADD8"  style="animation-delay: 23ms; transform-origin: center;" />
+        <text class="anim-target" x="18" y="14" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5" style="animation-delay: 46ms; transform-origin: center;">Go</text>
+        <text class="anim-target" x="476" y="14" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 69ms; transform-origin: center;">24%</text>
         <rect class="anim-target" x="0" y="20" width="476" height="3" fill="#252525" rx="1"  style="animation-delay: 92ms; transform-origin: center;" />
-        <rect class="anim-target" x="0" y="20" width="109.86666666666666" height="3" fill="#4F5D95" rx="1"  style="animation-delay: 115ms; transform-origin: center;" />
+        <rect class="anim-target" x="0" y="20" width="96.94117647058823" height="3" fill="#00ADD8" rx="1"  style="animation-delay: 115ms; transform-origin: center;" />
       </g>
     
       <g transform="translate(24, 74)">
-        <circle class="anim-target" cx="6" cy="8" r="4" fill="#f1e05a"  style="animation-delay: 138ms; transform-origin: center;" />
-        <text class="anim-target" x="18" y="14" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5" style="animation-delay: 162ms; transform-origin: center;">JavaScript</text>
-        <text class="anim-target" x="476" y="14" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 185ms; transform-origin: center;">27%</text>
+        <circle class="anim-target" cx="6" cy="8" r="4" fill="#4F5D95"  style="animation-delay: 138ms; transform-origin: center;" />
+        <text class="anim-target" x="18" y="14" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5" style="animation-delay: 162ms; transform-origin: center;">PHP</text>
+        <text class="anim-target" x="476" y="14" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 185ms; transform-origin: center;">24%</text>
         <rect class="anim-target" x="0" y="20" width="476" height="3" fill="#252525" rx="1"  style="animation-delay: 208ms; transform-origin: center;" />
-        <rect class="anim-target" x="0" y="20" width="109.86666666666666" height="3" fill="#f1e05a" rx="1"  style="animation-delay: 231ms; transform-origin: center;" />
+        <rect class="anim-target" x="0" y="20" width="96.94117647058823" height="3" fill="#4F5D95" rx="1"  style="animation-delay: 231ms; transform-origin: center;" />
       </g>
     
       <g transform="translate(24, 100)">
-        <circle class="anim-target" cx="6" cy="8" r="4" fill="#563d7c"  style="animation-delay: 254ms; transform-origin: center;" />
-        <text class="anim-target" x="18" y="14" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5" style="animation-delay: 277ms; transform-origin: center;">CSS</text>
-        <text class="anim-target" x="476" y="14" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 300ms; transform-origin: center;">20%</text>
+        <circle class="anim-target" cx="6" cy="8" r="4" fill="#f1e05a"  style="animation-delay: 254ms; transform-origin: center;" />
+        <text class="anim-target" x="18" y="14" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5" style="animation-delay: 277ms; transform-origin: center;">JavaScript</text>
+        <text class="anim-target" x="476" y="14" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 300ms; transform-origin: center;">24%</text>
         <rect class="anim-target" x="0" y="20" width="476" height="3" fill="#252525" rx="1"  style="animation-delay: 323ms; transform-origin: center;" />
-        <rect class="anim-target" x="0" y="20" width="82.4" height="3" fill="#563d7c" rx="1"  style="animation-delay: 346ms; transform-origin: center;" />
+        <rect class="anim-target" x="0" y="20" width="96.94117647058823" height="3" fill="#f1e05a" rx="1"  style="animation-delay: 346ms; transform-origin: center;" />
       </g>
     
       <g transform="translate(24, 126)">
-        <circle class="anim-target" cx="6" cy="8" r="4" fill="#3572A5"  style="animation-delay: 369ms; transform-origin: center;" />
-        <text class="anim-target" x="18" y="14" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5" style="animation-delay: 392ms; transform-origin: center;">Python</text>
-        <text class="anim-target" x="476" y="14" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 415ms; transform-origin: center;">13%</text>
+        <circle class="anim-target" cx="6" cy="8" r="4" fill="#563d7c"  style="animation-delay: 369ms; transform-origin: center;" />
+        <text class="anim-target" x="18" y="14" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5" style="animation-delay: 392ms; transform-origin: center;">CSS</text>
+        <text class="anim-target" x="476" y="14" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 415ms; transform-origin: center;">18%</text>
         <rect class="anim-target" x="0" y="20" width="476" height="3" fill="#252525" rx="1"  style="animation-delay: 438ms; transform-origin: center;" />
-        <rect class="anim-target" x="0" y="20" width="54.93333333333333" height="3" fill="#3572A5" rx="1"  style="animation-delay: 462ms; transform-origin: center;" />
+        <rect class="anim-target" x="0" y="20" width="72.70588235294119" height="3" fill="#563d7c" rx="1"  style="animation-delay: 462ms; transform-origin: center;" />
       </g>
     
       <g transform="translate(24, 152)">
-        <circle class="anim-target" cx="6" cy="8" r="4" fill="#b07219"  style="animation-delay: 485ms; transform-origin: center;" />
-        <text class="anim-target" x="18" y="14" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5" style="animation-delay: 508ms; transform-origin: center;">Java</text>
-        <text class="anim-target" x="476" y="14" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 531ms; transform-origin: center;">13%</text>
+        <circle class="anim-target" cx="6" cy="8" r="4" fill="#3572A5"  style="animation-delay: 485ms; transform-origin: center;" />
+        <text class="anim-target" x="18" y="14" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5" style="animation-delay: 508ms; transform-origin: center;">Python</text>
+        <text class="anim-target" x="476" y="14" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="11" fill="#7a7a7a" style="animation-delay: 531ms; transform-origin: center;">12%</text>
         <rect class="anim-target" x="0" y="20" width="476" height="3" fill="#252525" rx="1"  style="animation-delay: 554ms; transform-origin: center;" />
-        <rect class="anim-target" x="0" y="20" width="54.93333333333333" height="3" fill="#b07219" rx="1"  style="animation-delay: 577ms; transform-origin: center;" />
+        <rect class="anim-target" x="0" y="20" width="48.470588235294116" height="3" fill="#3572A5" rx="1"  style="animation-delay: 577ms; transform-origin: center;" />
       </g>
     
   
@@ -708,7 +709,7 @@
     </g>
   
 
-    <g transform="translate(10, 1082)" id="widget-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18">
+    <g transform="translate(10, 954)" id="widget-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18">
 
       
       
@@ -1007,8 +1008,8 @@
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.936s" x="546.7348484848485" y="130.22727272727272" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-09-19: 0 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.684s" x="560.1060606060606" y="50" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-09-20: 0 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.729s" x="560.1060606060606" y="63.371212121212125" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-09-21: 4 contributions</title></rect>
-<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.774s" x="560.1060606060606" y="76.74242424242425" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-09-22: 2 contributions</title></rect>
-<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.819s" x="560.1060606060606" y="90.11363636363636" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-09-23: 4 contributions</title></rect>
+<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.774s" x="560.1060606060606" y="76.74242424242425" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-09-22: 1 contribution</title></rect>
+<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.819s" x="560.1060606060606" y="90.11363636363636" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-09-23: 5 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.864s" x="560.1060606060606" y="103.48484848484848" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-09-24: 0 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.909s" x="560.1060606060606" y="116.85606060606061" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-09-25: 0 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.954s" x="560.1060606060606" y="130.22727272727272" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-09-26: 0 contributions</title></rect>
@@ -1054,11 +1055,11 @@
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.972s" x="640.3333333333334" y="103.48484848484848" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-11-05: 0 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:1.017s" x="640.3333333333334" y="116.85606060606061" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-11-06: 0 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:1.062s" x="640.3333333333334" y="130.22727272727272" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-11-07: 0 contributions</title></rect>
-<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.810s" x="653.7045454545455" y="50" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-11-08: 1 contribution</title></rect>
-<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.855s" x="653.7045454545455" y="63.371212121212125" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-11-09: 1 contribution</title></rect>
+<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.810s" x="653.7045454545455" y="50" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-11-08: 0 contributions</title></rect>
+<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.855s" x="653.7045454545455" y="63.371212121212125" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-11-09: 2 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.900s" x="653.7045454545455" y="76.74242424242425" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-11-10: 0 contributions</title></rect>
-<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.945s" x="653.7045454545455" y="90.11363636363636" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-11-11: 3 contributions</title></rect>
-<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.990s" x="653.7045454545455" y="103.48484848484848" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-11-12: 1 contribution</title></rect>
+<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.945s" x="653.7045454545455" y="90.11363636363636" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-11-11: 2 contributions</title></rect>
+<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.990s" x="653.7045454545455" y="103.48484848484848" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-11-12: 2 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:1.035s" x="653.7045454545455" y="116.85606060606061" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-11-13: 0 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:1.080s" x="653.7045454545455" y="130.22727272727272" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-11-14: 2 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.828s" x="667.0757575757576" y="50" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-11-15: 2 contributions</title></rect>
@@ -1075,8 +1076,8 @@
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:1.026s" x="680.4469696969697" y="103.48484848484848" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-11-26: 1 contribution</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:1.071s" x="680.4469696969697" y="116.85606060606061" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-11-27: 0 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:1.116s" x="680.4469696969697" y="130.22727272727272" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-11-28: 0 contributions</title></rect>
-<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.864s" x="693.8181818181818" y="50" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-11-29: 2 contributions</title></rect>
-<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.909s" x="693.8181818181818" y="63.371212121212125" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#5e2f62"><title>2026-11-30: 6 contributions</title></rect>
+<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.864s" x="693.8181818181818" y="50" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-11-29: 1 contribution</title></rect>
+<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.909s" x="693.8181818181818" y="63.371212121212125" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#5e2f62"><title>2026-11-30: 7 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.954s" x="693.8181818181818" y="76.74242424242425" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-12-01: 2 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.999s" x="693.8181818181818" y="90.11363636363636" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-12-02: 0 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:1.044s" x="693.8181818181818" y="103.48484848484848" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-12-03: 0 contributions</title></rect>
@@ -1105,6 +1106,8 @@
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:1.188s" x="733.9318181818181" y="130.22727272727272" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-12-26: 0 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.936s" x="747.3030303030303" y="50" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-12-27: 2 contributions</title></rect>
 <rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:0.981s" x="747.3030303030303" y="63.371212121212125" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-12-28: 0 contributions</title></rect>
+<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:1.026s" x="747.3030303030303" y="76.74242424242425" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#301934"><title>2026-12-29: 2 contributions</title></rect>
+<rect class="c-widget_91dfe498-cf8c-46a5-911e-0dd8194e8a18" style="animation-delay:1.071s" x="747.3030303030303" y="90.11363636363636" width="10.696969696969697" height="10.696969696969697" rx="2.5" fill="#161b22"><title>2026-12-30: 0 contributions</title></rect>
 <text x="640.4469696969697" y="158.2" fill="#7d8590" font-size="10" text-anchor="end">Less</text>
 <rect x="646.4469696969697" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#161b22"/>
 <rect x="659.8181818181819" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#301934"/>
@@ -1114,8 +1117,8 @@
 <rect x="713.3030303030304" y="149.59848484848484" width="10.696969696969697" height="10.696969696969697" rx="2.2" fill="#e894ef"/>
 <text x="758" y="158.2" fill="#7d8590" font-size="10" text-anchor="end">More</text>
 <line x1="0" y1="174.29545454545453" x2="780" y2="174.29545454545453" stroke="#252525" stroke-opacity="0.25"/>
-<text x="22" y="198.29545454545453" font-size="13" fill="#39d353"><tspan font-weight="700">109</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
-<text x="758" y="198.29545454545453" font-size="12" fill="#7d8590" text-anchor="end">Dec 28, 2025 &#8594; Dec 28, 2026</text>
+<text x="22" y="198.29545454545453" font-size="13" fill="#39d353"><tspan font-weight="700">111</tspan><tspan fill="#7d8590"> contributions in the last year</tspan></text>
+<text x="758" y="198.29545454545453" font-size="12" fill="#7d8590" text-anchor="end">Dec 28, 2025 &#8594; Dec 30, 2026</text>
 <text x="22" y="222.29545454545453" font-size="13" fill="#7d8590">current streak <tspan fill="#ffa657" font-weight="700">1 days</tspan><tspan fill="#7d8590">   &#183;   longest </tspan><tspan fill="#ffa657" font-weight="700">4 days</tspan></text>
 <text x="758" y="222.29545454545453" font-size="12" fill="#7d8590" text-anchor="end">best day <tspan fill="#f2cc60" font-weight="700">15</tspan> on Dec 16, 2026</text>
 </svg>
@@ -1123,7 +1126,7 @@
     </g>
   
 
-    <g transform="translate(0, 1330)" id="widget-widget_fa6a27fb-3433-4014-9640-73f1a197a0cf">
+    <g transform="translate(0, 1202)" id="widget-widget_fa6a27fb-3433-4014-9640-73f1a197a0cf">
 
       
         <style>
@@ -1353,7 +1356,7 @@
     </g>
   
 
-    <g transform="translate(0, 1382)" id="widget-widget_93750746-afe0-49ac-bb91-75a2a56cf24c">
+    <g transform="translate(0, 1254)" id="widget-widget_93750746-afe0-49ac-bb91-75a2a56cf24c">
 
       
       
@@ -1371,74 +1374,6 @@
       </g>
     </svg>
   
-  
-    </g>
-  
-
-    <g transform="translate(16, 830)" id="widget-widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933">
-
-      
-        <style>
-          @keyframes svg-fade-in-widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933-4 {
-            from { opacity: 0; }
-            to { opacity: 1; }
-          }
-          @keyframes svg-slide-up-widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933-4 {
-            from { opacity: 0; transform: translateY(8px); }
-            to { opacity: 1; transform: translateY(0); }
-          }
-          @keyframes svg-slide-down-widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933-4 {
-            from { opacity: 0; transform: translateY(-8px); }
-            to { opacity: 1; transform: translateY(0); }
-          }
-          @keyframes svg-slide-left-widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933-4 {
-            from { opacity: 0; transform: translateX(12px); }
-            to { opacity: 1; transform: translateX(0); }
-          }
-          @keyframes svg-slide-right-widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933-4 {
-            from { opacity: 0; transform: translateX(-12px); }
-            to { opacity: 1; transform: translateX(0); }
-          }
-          @keyframes svg-zoom-in-widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933-4 {
-            from { opacity: 0; transform: scale(0.9); }
-            to { opacity: 1; transform: scale(1); }
-          }
-          @keyframes svg-zoom-out-widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933-4 {
-            from { opacity: 0; transform: scale(1.1); }
-            to { opacity: 1; transform: scale(1); }
-          }
-          @keyframes svg-flip-x-widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933-4 {
-            from { opacity: 0; transform: perspective(400px) rotateX(90deg); }
-            to { opacity: 1; transform: perspective(400px) rotateX(0deg); }
-          }
-          @keyframes svg-flip-y-widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933-4 {
-            from { opacity: 0; transform: perspective(400px) rotateY(90deg); }
-            to { opacity: 1; transform: perspective(400px) rotateY(0deg); }
-          }
-          @keyframes svg-glitch-widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933-4 {
-            0% { opacity: 0; transform: skewX(10deg); }
-            20% { opacity: 0.8; transform: skewX(-10deg); }
-            40% { opacity: 0.5; transform: skewX(5deg); }
-            60% { opacity: 0.9; transform: skewX(0deg); }
-            100% { opacity: 1; }
-          }
-          @keyframes svg-scan-lines-widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933-4 {
-            0% { opacity: 0; clip-path: inset(100% 0 0 0); }
-            100% { opacity: 1; clip-path: inset(0 0 0 0); }
-          }
-
-          #widget-widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933 .anim-target {
-            animation-name: svg-scan-lines-widget_c1deaa7e-45b8-4460-bd2f-d8c41b78e933-4;
-            animation-duration: 1500ms;
-            animation-timing-function: ease-out;
-            animation-fill-mode: both;
-          }
-        </style>
-      
-      
-      <rect class="" x="0" y="0" width="768" height="244" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
-      
-      <text class="anim-target" x="24" y="36" font-family="'Inter Tight', sans-serif" font-size="14" fill="#e5e5e5" style="animation-delay: 0ms; transform-origin: center;">WRAPPED-ERAS</text>
   
     </g>
   
@@ -1509,21 +1444,21 @@
       
     <text class="anim-target" x="24" y="32" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2" style="animation-delay: 0ms; transform-origin: center;">[ DEVELOPER QUOTE ]</text>
     <g class="developer-quote-card">
-      <rect class="anim-target" x="12" y="44" width="472" height="146" rx="6" fill="#1a1829" stroke="#fe428e" stroke-width="1"  style="animation-delay: 67ms; transform-origin: center;" />
+      <rect class="anim-target" x="12" y="44" width="472" height="146" rx="6" fill="#1a1829" stroke="#fe428e" stroke-width="1"  style="animation-delay: 75ms; transform-origin: center;" />
       
-      <g transform="translate(28, 71)">
-        <path class="anim-target" d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h3c-.5 4-2 6-4 6zM17 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h3c-.5 4-2 6-4 6z" fill="#fe428e" transform="scale(0.7)" opacity="0.85"  style="animation-delay: 133ms; transform-origin: center;" />
+      <g transform="translate(28, 81)">
+        <path class="anim-target" d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h3c-.5 4-2 6-4 6zM17 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h3c-.5 4-2 6-4 6z" fill="#fe428e" transform="scale(0.7)" opacity="0.85"  style="animation-delay: 150ms; transform-origin: center;" />
       </g>
 
-      <text class="anim-target" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="500" fill="#a9fef7" font-style="italic" style="animation-delay: 200ms; transform-origin: center;">
-        <tspan class="anim-target" x="58" y="85" style="animation-delay: 267ms; transform-origin: center;">“Any fool can write code that a computer can</tspan><tspan class="anim-target" x="58" y="105" style="animation-delay: 333ms; transform-origin: center;">understand. Good programmers write code that</tspan><tspan class="anim-target" x="58" y="125" style="animation-delay: 400ms; transform-origin: center;">humans can understand.”</tspan>
+      <text class="anim-target" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="500" fill="#a9fef7" font-style="italic" style="animation-delay: 225ms; transform-origin: center;">
+        <tspan class="anim-target" x="58" y="95" style="animation-delay: 300ms; transform-origin: center;">“First, solve the problem. Then, write the</tspan><tspan class="anim-target" x="58" y="115" style="animation-delay: 375ms; transform-origin: center;">code.”</tspan>
       </text>
 
-      <text class="anim-target" x="464" y="163" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#f8d847" letter-spacing="0.5" style="animation-delay: 467ms; transform-origin: center;">
-        — Martin Fowler
+      <text class="anim-target" x="464" y="153" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#f8d847" letter-spacing="0.5" style="animation-delay: 450ms; transform-origin: center;">
+        — John Johnson
       </text>
 
-      <circle class="anim-target" cx="466" cy="62" r="3" fill="#fe428e" opacity="0.9"  style="animation-delay: 533ms; transform-origin: center;" />
+      <circle class="anim-target" cx="466" cy="62" r="3" fill="#fe428e" opacity="0.9"  style="animation-delay: 525ms; transform-origin: center;" />
     </g>
   
   
@@ -1635,7 +1570,7 @@
     <text x="20" y="42"><tspan fill="#30363d">│</tspan>                       <tspan fill="#3fb950" font-weight="bold">DNA</tspan>                      <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="59"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">███</tspan><tspan fill="#21262d">             </tspan> <tspan fill="#39c5cf" font-weight="bold"> 16%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">███</tspan><tspan fill="#21262d">             </tspan> <tspan fill="#39c5cf" font-weight="bold"> 17%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">███</tspan><tspan fill="#21262d">             </tspan> <tspan fill="#39c5cf" font-weight="bold"> 18%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">██</tspan><tspan fill="#21262d">              </tspan> <tspan fill="#39c5cf" font-weight="bold"> 12%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="127"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community   </tspan><tspan fill="#3fb950">██</tspan><tspan fill="#21262d">              </tspan> <tspan fill="#39c5cf" font-weight="bold"> 10%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="144"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Explorer    </tspan><tspan fill="#3fb950">███</tspan><tspan fill="#21262d">             </tspan> <tspan fill="#39c5cf" font-weight="bold"> 20%</tspan>             <tspan fill="#30363d">│</tspan></text>
@@ -1648,8 +1583,8 @@
     <text x="20" y="25"><tspan fill="#30363d">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="42"><tspan fill="#30363d">│</tspan>                       <tspan fill="#3fb950" font-weight="bold">DNA</tspan>                      <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="59"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">███</tspan><tspan fill="#21262d">             </tspan> <tspan fill="#39c5cf" font-weight="bold"> 21%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">████</tspan><tspan fill="#21262d">            </tspan> <tspan fill="#39c5cf" font-weight="bold"> 23%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">████</tspan><tspan fill="#21262d">            </tspan> <tspan fill="#39c5cf" font-weight="bold"> 22%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">████</tspan><tspan fill="#21262d">            </tspan> <tspan fill="#39c5cf" font-weight="bold"> 24%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">███</tspan><tspan fill="#21262d">             </tspan> <tspan fill="#39c5cf" font-weight="bold"> 16%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="127"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community   </tspan><tspan fill="#3fb950">██</tspan><tspan fill="#21262d">              </tspan> <tspan fill="#39c5cf" font-weight="bold"> 13%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="144"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Explorer    </tspan><tspan fill="#3fb950">████</tspan><tspan fill="#21262d">            </tspan> <tspan fill="#39c5cf" font-weight="bold"> 27%</tspan>             <tspan fill="#30363d">│</tspan></text>
@@ -1662,8 +1597,8 @@
     <text x="20" y="25"><tspan fill="#30363d">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="42"><tspan fill="#30363d">│</tspan>                       <tspan fill="#3fb950" font-weight="bold">DNA</tspan>                      <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="59"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">████</tspan><tspan fill="#21262d">            </tspan> <tspan fill="#39c5cf" font-weight="bold"> 26%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">█████</tspan><tspan fill="#21262d">           </tspan> <tspan fill="#39c5cf" font-weight="bold"> 29%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">████</tspan><tspan fill="#21262d">            </tspan> <tspan fill="#39c5cf" font-weight="bold"> 27%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">█████</tspan><tspan fill="#21262d">           </tspan> <tspan fill="#39c5cf" font-weight="bold"> 30%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">███</tspan><tspan fill="#21262d">             </tspan> <tspan fill="#39c5cf" font-weight="bold"> 20%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="127"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community   </tspan><tspan fill="#3fb950">███</tspan><tspan fill="#21262d">             </tspan> <tspan fill="#39c5cf" font-weight="bold"> 17%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="144"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Explorer    </tspan><tspan fill="#3fb950">█████</tspan><tspan fill="#21262d">           </tspan> <tspan fill="#39c5cf" font-weight="bold"> 33%</tspan>             <tspan fill="#30363d">│</tspan></text>
@@ -1677,7 +1612,7 @@
     <text x="20" y="42"><tspan fill="#30363d">│</tspan>                       <tspan fill="#3fb950" font-weight="bold">DNA</tspan>                      <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="59"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
     <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">█████</tspan><tspan fill="#21262d">           </tspan> <tspan fill="#39c5cf" font-weight="bold"> 32%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">██████</tspan><tspan fill="#21262d">          </tspan> <tspan fill="#39c5cf" font-weight="bold"> 35%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">██████</tspan><tspan fill="#21262d">          </tspan> <tspan fill="#39c5cf" font-weight="bold"> 36%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">████</tspan><tspan fill="#21262d">            </tspan> <tspan fill="#39c5cf" font-weight="bold"> 24%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="127"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community   </tspan><tspan fill="#3fb950">███</tspan><tspan fill="#21262d">             </tspan> <tspan fill="#39c5cf" font-weight="bold"> 20%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="144"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Explorer    </tspan><tspan fill="#3fb950">██████</tspan><tspan fill="#21262d">          </tspan> <tspan fill="#39c5cf" font-weight="bold"> 40%</tspan>             <tspan fill="#30363d">│</tspan></text>
@@ -1690,8 +1625,8 @@
     <text x="20" y="25"><tspan fill="#30363d">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="42"><tspan fill="#30363d">│</tspan>                       <tspan fill="#3fb950" font-weight="bold">DNA</tspan>                      <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="59"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">██████</tspan><tspan fill="#21262d">          </tspan> <tspan fill="#39c5cf" font-weight="bold"> 37%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">███████</tspan><tspan fill="#21262d">         </tspan> <tspan fill="#39c5cf" font-weight="bold"> 41%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">██████</tspan><tspan fill="#21262d">          </tspan> <tspan fill="#39c5cf" font-weight="bold"> 38%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">███████</tspan><tspan fill="#21262d">         </tspan> <tspan fill="#39c5cf" font-weight="bold"> 42%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">████</tspan><tspan fill="#21262d">            </tspan> <tspan fill="#39c5cf" font-weight="bold"> 28%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="127"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community   </tspan><tspan fill="#3fb950">████</tspan><tspan fill="#21262d">            </tspan> <tspan fill="#39c5cf" font-weight="bold"> 23%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="144"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Explorer    </tspan><tspan fill="#3fb950">████████</tspan><tspan fill="#21262d">        </tspan> <tspan fill="#39c5cf" font-weight="bold"> 47%</tspan>             <tspan fill="#30363d">│</tspan></text>
@@ -1704,9 +1639,9 @@
     <text x="20" y="25"><tspan fill="#30363d">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="42"><tspan fill="#30363d">│</tspan>                       <tspan fill="#3fb950" font-weight="bold">DNA</tspan>                      <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="59"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">███████</tspan><tspan fill="#21262d">         </tspan> <tspan fill="#39c5cf" font-weight="bold"> 42%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">███████</tspan><tspan fill="#21262d">         </tspan> <tspan fill="#39c5cf" font-weight="bold"> 46%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">█████</tspan><tspan fill="#21262d">           </tspan> <tspan fill="#39c5cf" font-weight="bold"> 32%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">███████</tspan><tspan fill="#21262d">         </tspan> <tspan fill="#39c5cf" font-weight="bold"> 43%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">████████</tspan><tspan fill="#21262d">        </tspan> <tspan fill="#39c5cf" font-weight="bold"> 47%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">█████</tspan><tspan fill="#21262d">           </tspan> <tspan fill="#39c5cf" font-weight="bold"> 33%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="127"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community   </tspan><tspan fill="#3fb950">████</tspan><tspan fill="#21262d">            </tspan> <tspan fill="#39c5cf" font-weight="bold"> 27%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="144"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Explorer    </tspan><tspan fill="#3fb950">████████</tspan><tspan fill="#21262d">        </tspan> <tspan fill="#39c5cf" font-weight="bold"> 53%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="161"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
@@ -1718,9 +1653,9 @@
     <text x="20" y="25"><tspan fill="#30363d">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="42"><tspan fill="#30363d">│</tspan>                       <tspan fill="#3fb950" font-weight="bold">DNA</tspan>                      <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="59"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">████████</tspan><tspan fill="#21262d">        </tspan> <tspan fill="#39c5cf" font-weight="bold"> 47%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">████████</tspan><tspan fill="#21262d">        </tspan> <tspan fill="#39c5cf" font-weight="bold"> 52%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">██████</tspan><tspan fill="#21262d">          </tspan> <tspan fill="#39c5cf" font-weight="bold"> 36%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">████████</tspan><tspan fill="#21262d">        </tspan> <tspan fill="#39c5cf" font-weight="bold"> 49%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">████████</tspan><tspan fill="#21262d">        </tspan> <tspan fill="#39c5cf" font-weight="bold"> 53%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">██████</tspan><tspan fill="#21262d">          </tspan> <tspan fill="#39c5cf" font-weight="bold"> 37%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="127"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community   </tspan><tspan fill="#3fb950">█████</tspan><tspan fill="#21262d">           </tspan> <tspan fill="#39c5cf" font-weight="bold"> 30%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="144"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Explorer    </tspan><tspan fill="#3fb950">██████████</tspan><tspan fill="#21262d">      </tspan> <tspan fill="#39c5cf" font-weight="bold"> 60%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="161"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
@@ -1732,9 +1667,9 @@
     <text x="20" y="25"><tspan fill="#30363d">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="42"><tspan fill="#30363d">│</tspan>                       <tspan fill="#3fb950" font-weight="bold">DNA</tspan>                      <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="59"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">████████</tspan><tspan fill="#21262d">        </tspan> <tspan fill="#39c5cf" font-weight="bold"> 53%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">█████████</tspan><tspan fill="#21262d">       </tspan> <tspan fill="#39c5cf" font-weight="bold"> 58%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">██████</tspan><tspan fill="#21262d">          </tspan> <tspan fill="#39c5cf" font-weight="bold"> 40%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">█████████</tspan><tspan fill="#21262d">       </tspan> <tspan fill="#39c5cf" font-weight="bold"> 54%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">█████████</tspan><tspan fill="#21262d">       </tspan> <tspan fill="#39c5cf" font-weight="bold"> 59%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">███████</tspan><tspan fill="#21262d">         </tspan> <tspan fill="#39c5cf" font-weight="bold"> 41%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="127"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community   </tspan><tspan fill="#3fb950">█████</tspan><tspan fill="#21262d">           </tspan> <tspan fill="#39c5cf" font-weight="bold"> 33%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="144"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Explorer    </tspan><tspan fill="#3fb950">███████████</tspan><tspan fill="#21262d">     </tspan> <tspan fill="#39c5cf" font-weight="bold"> 67%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="161"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
@@ -1746,9 +1681,9 @@
     <text x="20" y="25"><tspan fill="#30363d">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="42"><tspan fill="#30363d">│</tspan>                       <tspan fill="#3fb950" font-weight="bold">DNA</tspan>                      <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="59"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">█████████</tspan><tspan fill="#21262d">       </tspan> <tspan fill="#39c5cf" font-weight="bold"> 58%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">██████████</tspan><tspan fill="#21262d">      </tspan> <tspan fill="#39c5cf" font-weight="bold"> 64%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">███████</tspan><tspan fill="#21262d">         </tspan> <tspan fill="#39c5cf" font-weight="bold"> 44%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">█████████</tspan><tspan fill="#21262d">       </tspan> <tspan fill="#39c5cf" font-weight="bold"> 59%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">██████████</tspan><tspan fill="#21262d">      </tspan> <tspan fill="#39c5cf" font-weight="bold"> 65%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">███████</tspan><tspan fill="#21262d">         </tspan> <tspan fill="#39c5cf" font-weight="bold"> 45%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="127"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community   </tspan><tspan fill="#3fb950">██████</tspan><tspan fill="#21262d">          </tspan> <tspan fill="#39c5cf" font-weight="bold"> 37%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="144"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Explorer    </tspan><tspan fill="#3fb950">████████████</tspan><tspan fill="#21262d">    </tspan> <tspan fill="#39c5cf" font-weight="bold"> 73%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="161"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
@@ -1760,9 +1695,9 @@
     <text x="20" y="25"><tspan fill="#30363d">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="42"><tspan fill="#30363d">│</tspan>                       <tspan fill="#3fb950" font-weight="bold">DNA</tspan>                      <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="59"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">██████████</tspan><tspan fill="#21262d">      </tspan> <tspan fill="#39c5cf" font-weight="bold"> 63%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">███████████</tspan><tspan fill="#21262d">     </tspan> <tspan fill="#39c5cf" font-weight="bold"> 70%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">████████</tspan><tspan fill="#21262d">        </tspan> <tspan fill="#39c5cf" font-weight="bold"> 48%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">██████████</tspan><tspan fill="#21262d">      </tspan> <tspan fill="#39c5cf" font-weight="bold"> 65%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">███████████</tspan><tspan fill="#21262d">     </tspan> <tspan fill="#39c5cf" font-weight="bold"> 71%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">████████</tspan><tspan fill="#21262d">        </tspan> <tspan fill="#39c5cf" font-weight="bold"> 49%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="127"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community   </tspan><tspan fill="#3fb950">██████</tspan><tspan fill="#21262d">          </tspan> <tspan fill="#39c5cf" font-weight="bold"> 40%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="144"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Explorer    </tspan><tspan fill="#3fb950">█████████████</tspan><tspan fill="#21262d">   </tspan> <tspan fill="#39c5cf" font-weight="bold"> 80%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="161"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
@@ -1774,9 +1709,9 @@
     <text x="20" y="25"><tspan fill="#30363d">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="42"><tspan fill="#30363d">│</tspan>                       <tspan fill="#3fb950" font-weight="bold">DNA</tspan>                      <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="59"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">███████████</tspan><tspan fill="#21262d">     </tspan> <tspan fill="#39c5cf" font-weight="bold"> 68%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">████████████</tspan><tspan fill="#21262d">    </tspan> <tspan fill="#39c5cf" font-weight="bold"> 75%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">████████</tspan><tspan fill="#21262d">        </tspan> <tspan fill="#39c5cf" font-weight="bold"> 52%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">███████████</tspan><tspan fill="#21262d">     </tspan> <tspan fill="#39c5cf" font-weight="bold"> 70%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">████████████</tspan><tspan fill="#21262d">    </tspan> <tspan fill="#39c5cf" font-weight="bold"> 77%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">████████</tspan><tspan fill="#21262d">        </tspan> <tspan fill="#39c5cf" font-weight="bold"> 53%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="127"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community   </tspan><tspan fill="#3fb950">███████</tspan><tspan fill="#21262d">         </tspan> <tspan fill="#39c5cf" font-weight="bold"> 43%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="144"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Explorer    </tspan><tspan fill="#3fb950">██████████████</tspan><tspan fill="#21262d">  </tspan> <tspan fill="#39c5cf" font-weight="bold"> 87%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="161"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
@@ -1788,9 +1723,9 @@
     <text x="20" y="25"><tspan fill="#30363d">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="42"><tspan fill="#30363d">│</tspan>                       <tspan fill="#3fb950" font-weight="bold">DNA</tspan>                      <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="59"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">████████████</tspan><tspan fill="#21262d">    </tspan> <tspan fill="#39c5cf" font-weight="bold"> 74%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">█████████████</tspan><tspan fill="#21262d">   </tspan> <tspan fill="#39c5cf" font-weight="bold"> 81%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">█████████</tspan><tspan fill="#21262d">       </tspan> <tspan fill="#39c5cf" font-weight="bold"> 56%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">████████████</tspan><tspan fill="#21262d">    </tspan> <tspan fill="#39c5cf" font-weight="bold"> 76%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">█████████████</tspan><tspan fill="#21262d">   </tspan> <tspan fill="#39c5cf" font-weight="bold"> 83%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">█████████</tspan><tspan fill="#21262d">       </tspan> <tspan fill="#39c5cf" font-weight="bold"> 57%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="127"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community   </tspan><tspan fill="#3fb950">████████</tspan><tspan fill="#21262d">        </tspan> <tspan fill="#39c5cf" font-weight="bold"> 47%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="144"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Explorer    </tspan><tspan fill="#3fb950">███████████████</tspan><tspan fill="#21262d"> </tspan> <tspan fill="#39c5cf" font-weight="bold"> 93%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="161"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
@@ -1802,9 +1737,9 @@
     <text x="20" y="25"><tspan fill="#30363d">┌────────────────────────────────────────────────┐</tspan></text>
     <text x="20" y="42"><tspan fill="#30363d">│</tspan>                       <tspan fill="#3fb950" font-weight="bold">DNA</tspan>                      <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="59"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">█████████████</tspan><tspan fill="#21262d">   </tspan> <tspan fill="#39c5cf" font-weight="bold"> 79%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">██████████████</tspan><tspan fill="#21262d">  </tspan> <tspan fill="#39c5cf" font-weight="bold"> 87%</tspan>             <tspan fill="#30363d">│</tspan></text>
-    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">██████████</tspan><tspan fill="#21262d">      </tspan> <tspan fill="#39c5cf" font-weight="bold"> 60%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="76"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Builder     </tspan><tspan fill="#3fb950">█████████████</tspan><tspan fill="#21262d">   </tspan> <tspan fill="#39c5cf" font-weight="bold"> 81%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="93"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Maintainer  </tspan><tspan fill="#3fb950">██████████████</tspan><tspan fill="#21262d">  </tspan> <tspan fill="#39c5cf" font-weight="bold"> 89%</tspan>             <tspan fill="#30363d">│</tspan></text>
+    <text x="20" y="110"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Open Source </tspan><tspan fill="#3fb950">██████████</tspan><tspan fill="#21262d">      </tspan> <tspan fill="#39c5cf" font-weight="bold"> 61%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="127"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Community   </tspan><tspan fill="#3fb950">████████</tspan><tspan fill="#21262d">        </tspan> <tspan fill="#39c5cf" font-weight="bold"> 50%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="144"><tspan fill="#30363d">│</tspan>  <tspan fill="#e5e5e5">Explorer    </tspan><tspan fill="#3fb950">████████████████</tspan><tspan fill="#21262d"></tspan> <tspan fill="#39c5cf" font-weight="bold">100%</tspan>             <tspan fill="#30363d">│</tspan></text>
     <text x="20" y="161"><tspan fill="#30363d">│</tspan>  <tspan fill="#30363d">──────────────────────────────────────────────</tspan><tspan fill="#30363d">│</tspan></text>
@@ -1813,6 +1748,74 @@
     <text x="20" y="212"><tspan fill="#30363d">└────────────────────────────────────────────────┘</tspan></text>
   </g>
 
+</svg>
+  
+    </g>
+  
+
+    <g transform="translate(16, 822)" id="widget-widget_a240c876-284a-4a31-bef4-76771c632906">
+
+      
+      
+      
+      
+      <svg id="widget_a240c876-284a-4a31-bef4-76771c632906" width="768" height="112" viewBox="0 0 768 112" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    #widget_a240c876-284a-4a31-bef4-76771c632906 .pod-1 { animation: widget_a240c876-284a-4a31-bef4-76771c632906_p1 6s linear infinite; }
+    #widget_a240c876-284a-4a31-bef4-76771c632906 .pod-2 { animation: widget_a240c876-284a-4a31-bef4-76771c632906_p2 6s linear infinite; }
+    #widget_a240c876-284a-4a31-bef4-76771c632906 .pod-3 { animation: widget_a240c876-284a-4a31-bef4-76771c632906_p3 6s linear infinite; }
+    #widget_a240c876-284a-4a31-bef4-76771c632906 .pod-4 { animation: widget_a240c876-284a-4a31-bef4-76771c632906_p4 6s linear infinite; }
+    #widget_a240c876-284a-4a31-bef4-76771c632906 .pod-5 { animation: widget_a240c876-284a-4a31-bef4-76771c632906_p5 6s linear infinite; }
+    @keyframes widget_a240c876-284a-4a31-bef4-76771c632906_p1 { 0%,8% { fill:#2a0b0b; } 10%,72% { fill:#ff1e1e; } 74%,100% { fill:#2a0b0b; } }
+    @keyframes widget_a240c876-284a-4a31-bef4-76771c632906_p2 { 0%,20% { fill:#2a0b0b; } 22%,72% { fill:#ff1e1e; } 74%,100% { fill:#2a0b0b; } }
+    @keyframes widget_a240c876-284a-4a31-bef4-76771c632906_p3 { 0%,32% { fill:#2a0b0b; } 34%,72% { fill:#ff1e1e; } 74%,100% { fill:#2a0b0b; } }
+    @keyframes widget_a240c876-284a-4a31-bef4-76771c632906_p4 { 0%,44% { fill:#2a0b0b; } 46%,72% { fill:#ff1e1e; } 74%,100% { fill:#2a0b0b; } }
+    @keyframes widget_a240c876-284a-4a31-bef4-76771c632906_p5 { 0%,56% { fill:#2a0b0b; } 58%,72% { fill:#ff1e1e; } 74%,100% { fill:#2a0b0b; } }
+    
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <rect x="0" y="0" width="768" height="112" fill="#0a0a0d"/>
+  <svg x="0" y="0" width="768" height="112" viewBox="0 0 768 112" preserveAspectRatio="xMidYMid meet">
+    <defs>
+      <linearGradient id="widget_a240c876-284a-4a31-bef4-76771c632906_alloy" x2="0" y2="1"><stop stop-color="#adb1b3"/><stop offset=".12" stop-color="#41454a"/><stop offset=".56" stop-color="#191b1f"/><stop offset="1" stop-color="#494c50"/></linearGradient>
+      <radialGradient id="widget_a240c876-284a-4a31-bef4-76771c632906_glass" cx=".38" cy=".26" r=".75"><stop stop-color="#fff" stop-opacity=".19"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-opacity=".14"/><stop offset="1" stop-opacity=".78"/></radialGradient>
+      <pattern id="widget_a240c876-284a-4a31-bef4-76771c632906_diodes" width="3.2" height="2.8" patternUnits="userSpaceOnUse"><path d="M.7 .6h1.3v1.1H.7Z" fill="#ffb0a1" opacity=".42"/></pattern>
+      <pattern id="widget_a240c876-284a-4a31-bef4-76771c632906_truss" width="40" height="15" patternUnits="userSpaceOnUse"><path d="M0 14L20 2l20 12" stroke="#5a5c60" stroke-width="2.5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 3H768M0 16H768" stroke="url(#widget_a240c876-284a-4a31-bef4-76771c632906_alloy)" stroke-width="4"/>
+    <rect y="3" width="768" height="14" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_truss)"/>
+    <g transform="translate(205 6)">
+      <path d="M13 0v7h28V0" fill="none" stroke="#95989a" stroke-width="3"/>
+      <path d="M7 6h42l5 6v66l-5 4H6l-5-4V12Z" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_alloy)" stroke="#64696e"/>
+      <path d="M8 10h38l4 4v60l-4 4H8l-4-4V14Z" fill="#151619"/>
+      <g><circle cx="27" cy="28" r="15" fill="#050608" stroke="#45464a"/><circle cx="27" cy="28" r="12" class="pod-1" fill="#371315"/><circle cx="27" cy="28" r="12" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_diodes)"/><circle cx="27" cy="28" r="13" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_glass)"/><path d="M10 27q2-26 34-16l-3 9q-18-8-31 7Z" fill="#202327" stroke="#484b4f" stroke-width=".8"/></g><g><circle cx="27" cy="61" r="15" fill="#050608" stroke="#45464a"/><circle cx="27" cy="61" r="12" class="pod-1" fill="#371315"/><circle cx="27" cy="61" r="12" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_diodes)"/><circle cx="27" cy="61" r="13" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_glass)"/><path d="M10 60q2-26 34-16l-3 9q-18-8-31 7Z" fill="#202327" stroke="#484b4f" stroke-width=".8"/></g>
+      <circle cx="9" cy="12" r="1.4" fill="#83858a"/><circle cx="9" cy="75" r="1.4" fill="#83858a"/><circle cx="45" cy="12" r="1.4" fill="#83858a"/><circle cx="45" cy="75" r="1.4" fill="#83858a"/></g><g transform="translate(280 6)">
+      <path d="M13 0v7h28V0" fill="none" stroke="#95989a" stroke-width="3"/>
+      <path d="M7 6h42l5 6v66l-5 4H6l-5-4V12Z" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_alloy)" stroke="#64696e"/>
+      <path d="M8 10h38l4 4v60l-4 4H8l-4-4V14Z" fill="#151619"/>
+      <g><circle cx="27" cy="28" r="15" fill="#050608" stroke="#45464a"/><circle cx="27" cy="28" r="12" class="pod-2" fill="#371315"/><circle cx="27" cy="28" r="12" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_diodes)"/><circle cx="27" cy="28" r="13" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_glass)"/><path d="M10 27q2-26 34-16l-3 9q-18-8-31 7Z" fill="#202327" stroke="#484b4f" stroke-width=".8"/></g><g><circle cx="27" cy="61" r="15" fill="#050608" stroke="#45464a"/><circle cx="27" cy="61" r="12" class="pod-2" fill="#371315"/><circle cx="27" cy="61" r="12" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_diodes)"/><circle cx="27" cy="61" r="13" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_glass)"/><path d="M10 60q2-26 34-16l-3 9q-18-8-31 7Z" fill="#202327" stroke="#484b4f" stroke-width=".8"/></g>
+      <circle cx="9" cy="12" r="1.4" fill="#83858a"/><circle cx="9" cy="75" r="1.4" fill="#83858a"/><circle cx="45" cy="12" r="1.4" fill="#83858a"/><circle cx="45" cy="75" r="1.4" fill="#83858a"/></g><g transform="translate(355 6)">
+      <path d="M13 0v7h28V0" fill="none" stroke="#95989a" stroke-width="3"/>
+      <path d="M7 6h42l5 6v66l-5 4H6l-5-4V12Z" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_alloy)" stroke="#64696e"/>
+      <path d="M8 10h38l4 4v60l-4 4H8l-4-4V14Z" fill="#151619"/>
+      <g><circle cx="27" cy="28" r="15" fill="#050608" stroke="#45464a"/><circle cx="27" cy="28" r="12" class="pod-3" fill="#371315"/><circle cx="27" cy="28" r="12" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_diodes)"/><circle cx="27" cy="28" r="13" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_glass)"/><path d="M10 27q2-26 34-16l-3 9q-18-8-31 7Z" fill="#202327" stroke="#484b4f" stroke-width=".8"/></g><g><circle cx="27" cy="61" r="15" fill="#050608" stroke="#45464a"/><circle cx="27" cy="61" r="12" class="pod-3" fill="#371315"/><circle cx="27" cy="61" r="12" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_diodes)"/><circle cx="27" cy="61" r="13" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_glass)"/><path d="M10 60q2-26 34-16l-3 9q-18-8-31 7Z" fill="#202327" stroke="#484b4f" stroke-width=".8"/></g>
+      <circle cx="9" cy="12" r="1.4" fill="#83858a"/><circle cx="9" cy="75" r="1.4" fill="#83858a"/><circle cx="45" cy="12" r="1.4" fill="#83858a"/><circle cx="45" cy="75" r="1.4" fill="#83858a"/></g><g transform="translate(430 6)">
+      <path d="M13 0v7h28V0" fill="none" stroke="#95989a" stroke-width="3"/>
+      <path d="M7 6h42l5 6v66l-5 4H6l-5-4V12Z" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_alloy)" stroke="#64696e"/>
+      <path d="M8 10h38l4 4v60l-4 4H8l-4-4V14Z" fill="#151619"/>
+      <g><circle cx="27" cy="28" r="15" fill="#050608" stroke="#45464a"/><circle cx="27" cy="28" r="12" class="pod-4" fill="#371315"/><circle cx="27" cy="28" r="12" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_diodes)"/><circle cx="27" cy="28" r="13" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_glass)"/><path d="M10 27q2-26 34-16l-3 9q-18-8-31 7Z" fill="#202327" stroke="#484b4f" stroke-width=".8"/></g><g><circle cx="27" cy="61" r="15" fill="#050608" stroke="#45464a"/><circle cx="27" cy="61" r="12" class="pod-4" fill="#371315"/><circle cx="27" cy="61" r="12" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_diodes)"/><circle cx="27" cy="61" r="13" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_glass)"/><path d="M10 60q2-26 34-16l-3 9q-18-8-31 7Z" fill="#202327" stroke="#484b4f" stroke-width=".8"/></g>
+      <circle cx="9" cy="12" r="1.4" fill="#83858a"/><circle cx="9" cy="75" r="1.4" fill="#83858a"/><circle cx="45" cy="12" r="1.4" fill="#83858a"/><circle cx="45" cy="75" r="1.4" fill="#83858a"/></g><g transform="translate(505 6)">
+      <path d="M13 0v7h28V0" fill="none" stroke="#95989a" stroke-width="3"/>
+      <path d="M7 6h42l5 6v66l-5 4H6l-5-4V12Z" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_alloy)" stroke="#64696e"/>
+      <path d="M8 10h38l4 4v60l-4 4H8l-4-4V14Z" fill="#151619"/>
+      <g><circle cx="27" cy="28" r="15" fill="#050608" stroke="#45464a"/><circle cx="27" cy="28" r="12" class="pod-5" fill="#371315"/><circle cx="27" cy="28" r="12" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_diodes)"/><circle cx="27" cy="28" r="13" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_glass)"/><path d="M10 27q2-26 34-16l-3 9q-18-8-31 7Z" fill="#202327" stroke="#484b4f" stroke-width=".8"/></g><g><circle cx="27" cy="61" r="15" fill="#050608" stroke="#45464a"/><circle cx="27" cy="61" r="12" class="pod-5" fill="#371315"/><circle cx="27" cy="61" r="12" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_diodes)"/><circle cx="27" cy="61" r="13" fill="url(#widget_a240c876-284a-4a31-bef4-76771c632906_glass)"/><path d="M10 60q2-26 34-16l-3 9q-18-8-31 7Z" fill="#202327" stroke="#484b4f" stroke-width=".8"/></g>
+      <circle cx="9" cy="12" r="1.4" fill="#83858a"/><circle cx="9" cy="75" r="1.4" fill="#83858a"/><circle cx="45" cy="12" r="1.4" fill="#83858a"/><circle cx="45" cy="75" r="1.4" fill="#83858a"/></g>
+    <!-- Left / Right Broadcast Tags -->
+    <text x="20" y="52" font-family="'Arial Narrow', 'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="800" font-style="italic" letter-spacing="1.2" fill="#ff3535">RACE CONTROL</text>
+    <text x="20" y="70" font-family="'Arial Narrow', 'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="900" font-style="italic" fill="#ffffff">FERRARI</text>
+    <text x="748" y="52" text-anchor="end" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="10" fill="#a1a1aa">STREAK 1 DAYS</text>
+    <text x="748" y="70" text-anchor="end" font-family="'JetBrains Mono', 'Consolas', monospace" font-size="11" font-weight="bold" fill="#00d26a">TRACK CLEAR</text>
+    <text x="384" y="100" text-anchor="middle" font-family="'Arial Narrow', 'Inter Tight', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="800" font-style="italic" letter-spacing="2.2" fill="#d4d4d8" textLength="410" lengthAdjust="spacingAndGlyphs">IT&apos;S LIGHTS OUT AND AWAY WE GO — @FKHDZ</text>
+  </svg>
 </svg>
   
     </g>
