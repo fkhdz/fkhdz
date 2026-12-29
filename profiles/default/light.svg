@@ -1731,13 +1731,13 @@
     </g>
   
 
-    <g transform="translate(16, 822)" id="widget-widget_a240c876-284a-4a31-bef4-76771c632906">
+    <g transform="translate(8, 828)" id="widget-widget_a240c876-284a-4a31-bef4-76771c632906">
 
       
       
       
       
-      <svg id="widget_a240c876-284a-4a31-bef4-76771c632906" width="768" height="112" viewBox="0 0 768 112" xmlns="http://www.w3.org/2000/svg">
+      <svg id="widget_a240c876-284a-4a31-bef4-76771c632906" width="784" height="112" viewBox="0 0 784 112" xmlns="http://www.w3.org/2000/svg">
   <style>
     #widget_a240c876-284a-4a31-bef4-76771c632906 .pod-1 { animation: widget_a240c876-284a-4a31-bef4-76771c632906_p1 6s linear infinite; }
     #widget_a240c876-284a-4a31-bef4-76771c632906 .pod-2 { animation: widget_a240c876-284a-4a31-bef4-76771c632906_p2 6s linear infinite; }
@@ -1751,8 +1751,8 @@
     @keyframes widget_a240c876-284a-4a31-bef4-76771c632906_p5 { 0%,56% { fill:#2a0b0b; } 58%,72% { fill:#ff1e1e; } 74%,100% { fill:#2a0b0b; } }
     
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
-  <rect x="0" y="0" width="768" height="112" fill="#0a0a0d"/>
-  <svg x="0" y="0" width="768" height="112" viewBox="0 0 768 112" preserveAspectRatio="xMidYMid meet">
+  <rect x="0" y="0" width="784" height="112" fill="#0a0a0d"/>
+  <svg x="0" y="0" width="784" height="112" viewBox="0 0 768 112" preserveAspectRatio="xMidYMid meet">
     <defs>
       <linearGradient id="widget_a240c876-284a-4a31-bef4-76771c632906_alloy" x2="0" y2="1"><stop stop-color="#adb1b3"/><stop offset=".12" stop-color="#41454a"/><stop offset=".56" stop-color="#191b1f"/><stop offset="1" stop-color="#494c50"/></linearGradient>
       <radialGradient id="widget_a240c876-284a-4a31-bef4-76771c632906_glass" cx=".38" cy=".26" r=".75"><stop stop-color="#fff" stop-opacity=".19"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-opacity=".14"/><stop offset="1" stop-opacity=".78"/></radialGradient>
