@@ -11669,23 +11669,6 @@
       "zIndex": 8
     },
     {
-      "instanceId": "widget_93750746-afe0-49ac-bb91-75a2a56cf24c",
-      "widgetId": "codeweb-minimal-badge",
-      "name": "Codeweb-minimal-badge Widget",
-      "position": {
-        "x": 0,
-        "y": 1254
-      },
-      "size": {
-        "width": 800,
-        "height": 44
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 9
-    },
-    {
       "instanceId": "widget_eb25c822-0ffc-474b-85a8-e6856036caec",
       "widgetId": "readme-quotes",
       "name": "Readme-quotes Widget",
@@ -11765,7 +11748,7 @@
   "templateId": "terminal",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798566480127_8eauc",
-    "updatedAt": "2026-12-29T17:48:02.959Z"
+    "revision": "rev_1798566570980_21qdw",
+    "updatedAt": "2026-12-29T17:49:33.909Z"
   }
 }
